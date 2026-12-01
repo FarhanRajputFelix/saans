@@ -25,3 +25,8 @@ reports/*.pptx
 # Power BI project: local cache and per-user settings
 **/.pbi/localSettings.json
 **/.pbi/cache.abf
+
+# course reports: kept out of the public repository until they are graded
+reports/SAANS_IEEE_Short_Report.docx
+reports/SAANS_Project_Report.docx
+reports/report_source/
