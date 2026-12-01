@@ -62,6 +62,31 @@ FORMATS = {"skill_vs_persistence": "+0.0%;-0.0%;0.0%", "hit_rate": "0.0%", "fals
            "raw_records": "#,0", "percent": "0.0", "forecast_24h": "0", "forecast_48h": "0", "last_24h": "0", "aqi": "0",
            "pm25": "0", "pm10": "0", "temperature_2m": "0.0", "relative_humidity_2m": "0", "wind_speed_10m": "0.0",
            "boundary_layer_height": "#,0", "fires_300km": "#,0"}
+# visible cleaning and filtering in Power Query (Transform data > Applied steps), after the type step of each table.
+# {prev} is the previous step. The data were already cleaned in Python (notebook 02); these steps re-check it inside
+# Power BI, so a refresh can never load a duplicate, an impossible value or a point outside the map.
+CLEAN_STEPS = {
+    "Forecasts": [
+        ("Removed duplicate forecasts", 'Table.Distinct({prev}, {{"forecast_id"}})'),
+        ("Removed rows without a forecast", "Table.SelectRows({prev}, each [forecast_24h] <> null and [city] <> null)"),
+        ("Trimmed text", 'Table.TransformColumns({prev}, {{{{"city", Text.Trim, type text}}, {{"category", Text.Trim, type text}}, '
+                         '{{"category_short", Text.Trim, type text}}}})'),
+        ("Kept valid probabilities", "Table.SelectRows({prev}, each [hazard_prob] = null or ([hazard_prob] >= 0 and [hazard_prob] <= 1))"),
+    ],
+    "Chart": [
+        ("Removed empty hours", "Table.SelectRows({prev}, each List.NonNullCount({{[observed], [actual_after], [forecast], [band_low], [band_high]}}) > 0)"),
+        ("Removed negative values", "Table.SelectRows({prev}, each ([observed] = null or [observed] >= 0) and ([actual_after] = null or [actual_after] >= 0))"),
+    ],
+    "MapPoints": [
+        ("Kept points inside the map", "Table.SelectRows({prev}, each [latitude] >= LAT0 and [latitude] <= LAT1 and [longitude] >= LON0 and [longitude] <= LON1)"),
+        ("Removed duplicate points", 'Table.Distinct({prev}, {{"issue_key", "kind", "point_id"}})'),
+    ],
+    "Drivers": [("Removed empty contributions", "Table.SelectRows({prev}, each [ug_m3] <> null)")],
+    "WhatIf": [("Kept valid fire reductions", "Table.SelectRows({prev}, each [fire_reduction_pct] >= 0 and [fire_reduction_pct] <= 100)")],
+    "Sensor map": [("Removed sensors without coordinates", "Table.SelectRows({prev}, each [lat] <> null and [lon] <> null)"),
+                   ("Removed duplicate sensors", 'Table.Distinct({prev}, {{"provider", "location", "lat", "lon"}})')],
+    "Cleaning steps": [("Removed empty rows", "Table.SelectRows({prev}, each [action] <> null and [action] <> \"\")")],
+}
 M_TYPE = {"string": "type text", "double": "type number", "int64": "Int64.Type", "dateTime": "type datetime", "date": "type date"}
 
 MEASURES = {
@@ -154,8 +179,14 @@ def model_table(name, path, overrides):
     m = ["let",
          f'    Source = Csv.Document(Web.Contents("{BASE_URL}", [RelativePath = "{path}"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),',
          "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
-         f'    Typed = Table.TransformColumnTypes(Headers, {{{types}}}, "en-US")',
-         "in", "    Typed"]
+         f'    #"Changed type" = Table.TransformColumnTypes(Headers, {{{types}}}, "en-US")']
+    prev = '#"Changed type"'
+    for step, expr in CLEAN_STEPS.get(name, []):
+        expr = expr.replace("LAT0", str(LAT0)).replace("LAT1", str(LAT1)).replace("LON0", str(LON0)).replace("LON1", str(LON1))
+        m[-1] += ","
+        m.append(f'    #"{step}" = ' + expr.format(prev=prev))
+        prev = f'#"{step}"'
+    m += ["in", f"    {prev}"]
     table = {"name": name, "columns": columns,
              "partitions": [{"name": name, "mode": "import", "source": {"type": "m", "expression": m}}],
              "annotations": [{"name": "PBI_ResultType", "value": "Table"}]}
@@ -182,11 +213,20 @@ def cleaned_table():
     for c in cities:
         m.append(f'    {c} = Table.SelectColumns(Table.PromoteHeaders(Csv.Document(Web.Contents("{BASE_URL}", [RelativePath = "data/processed/csv/master_hourly_{c}.csv"]), '
                  f'[Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]), [PromoteAllScalars = true]), {pick}),')
+    flags = ["pm25_interpolated", "long_gap", "blh_imputed", "is_test_season", "extreme_event", "fireworks_night"]
+    yes_no = ", ".join(f'{{"{f}", each if _ = "True" then "Yes" else if _ = "False" then "No" else _, type text}}' for f in flags)
     m += [f"    Combined = Table.Combine({{{', '.join(cities)}}}),",
-          f'    Typed = Table.TransformColumnTypes(Combined, {{{types}}}, "en-US"),',
-          '    Proper = Table.TransformColumns(Typed, {{"city", Text.Proper, type text}}),',
-          '    WithDate = Table.AddColumn(Proper, "date", each DateTime.Date([time_pkt]), type date)',
-          "in", "    WithDate"]
+          f'    #"Changed type" = Table.TransformColumnTypes(Combined, {{{types}}}, "en-US"),',
+          '    #"Trimmed text" = Table.TransformColumns(#"Changed type", {{"city", Text.Trim, type text}, {"pm25_source", Text.Trim, type text}}),',
+          '    #"Capitalised city names" = Table.TransformColumns(#"Trimmed text", {{"city", Text.Proper, type text}}),',
+          '    #"Removed duplicate city-hours" = Table.Distinct(#"Capitalised city names", {"city", "time_pkt"}),',
+          # study period: 1 Jan 2020 to 31 Jan 2026 (UTC), i.e. 05:00 on 1 Jan 2020 to 04:00 on 1 Feb 2026 in Pakistan time
+          '    #"Kept study period" = Table.SelectRows(#"Removed duplicate city-hours", each [time_pkt] >= #datetime(2020, 1, 1, 5, 0, 0) '
+          'and [time_pkt] <= #datetime(2026, 2, 1, 4, 0, 0)),',
+          '    #"Removed impossible PM2.5" = Table.SelectRows(#"Kept study period", each [pm25] = null or ([pm25] >= 0 and [pm25] <= 1000)),',
+          f'    #"Flags as Yes/No" = Table.TransformColumns(#"Removed impossible PM2.5", {{{yes_no}}}),',
+          '    #"Added date" = Table.AddColumn(#"Flags as Yes/No", "date", each DateTime.Date([time_pkt]), type date)',
+          "in", '    #"Added date"']
     return {"name": "Cleaned hourly", "columns": columns,
             "partitions": [{"name": "Cleaned hourly", "mode": "import", "source": {"type": "m", "expression": m}}],
             "measures": [{"name": "Average PM2.5", "expression": "AVERAGE('Cleaned hourly'[pm25])", "formatString": "0"}],

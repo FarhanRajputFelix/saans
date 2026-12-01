@@ -31,6 +31,22 @@ The Power BI version of the SAANS dashboard. It shows the same forecasts, explan
 
 **Data model.** `Issues` (one row per forecast time) and `Cities` filter `Forecasts` (one row per city and time), which filters `Drivers`, `WhatIf` and `Chart`. `MapPoints` follows `Issues` only, so the map always shows every city and the fires for the chosen time. The evaluation and data-quality tables stand alone. `Fire reduction` is a what-if parameter (0 to 100%).
 
+## Cleaning and filtering inside Power BI
+
+The data arrive already cleaned by the Python pipeline (notebook 02), and Power Query checks them again on every refresh with named steps you can see under **Transform data → Applied steps**:
+
+| Table | Steps |
+|---|---|
+| Cleaned hourly | Changed type · Trimmed text · Capitalised city names · Removed duplicate city-hours · Kept study period · Removed impossible PM2.5 · Flags as Yes/No · Added date |
+| Forecasts | Removed duplicate forecasts · Removed rows without a forecast · Trimmed text · Kept valid probabilities |
+| Chart | Removed empty hours · Removed negative values |
+| MapPoints | Kept points inside the map · Removed duplicate points |
+| Drivers, WhatIf, Sensor map, Cleaning steps | Removed empty contributions · Kept valid fire reductions · Removed sensors without coordinates · Removed duplicate sensors · Removed empty rows |
+
+On the pages, slicers filter by season, forecast date, city and period, and page-level filters separate the live run from the test-season replay.
+
+![Power Query: applied steps of the cleaned hourly table](../reports/figures/powerbi_powerquery.png)
+
 ## Notes
 
 * Power BI shows precomputed forecasts and runs no model itself, like the web dashboard's snapshot mode. "Live" is the latest live run saved in the repository.

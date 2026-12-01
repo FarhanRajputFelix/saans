@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "SAANS"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ac780e4a-c38a-496c-9e21-2a6eb1ca78a2"
+  }
+}
