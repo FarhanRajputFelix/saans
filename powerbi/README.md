@@ -26,7 +26,7 @@ The Power BI version of the SAANS dashboard. It shows the same forecasts, explan
 | File | Role |
 |---|---|
 | `export_data.py` | Writes the report's tables (`data/*.csv`) from the project's outputs: forecasts for the 930 test-season days and the latest live run, SHAP drivers, what-if values, the hourly chart series, map points, evaluation and data-quality tables. The daily GitHub job re-runs it after each live forecast |
-| `build_pbip.py` | Writes the Power BI project: the semantic model (tables, relationships, DAX measures) and the six report pages |
+| `build_pbip.py` | Writes the Power BI project: the semantic model (tables, relationships, DAX measures) and the six report pages. When Power BI Desktop opens the project it saves the report in its folder-based format (one file per page and visual), which is what is stored here |
 | `make_basemap.py` | Draws the map background from Natural Earth country borders |
 
 **Data model.** `Issues` (one row per forecast time) and `Cities` filter `Forecasts` (one row per city and time), which filters `Drivers`, `WhatIf` and `Chart`. `MapPoints` follows `Issues` only, so the map always shows every city and the fires for the chosen time. The evaluation and data-quality tables stand alone. `Fire reduction` is a what-if parameter (0 to 100%).
