@@ -4,9 +4,9 @@
 
 SAANS forecasts PM2.5 for the next 24 and 48 hours in Lahore, Faisalabad, Multan, Islamabad and Karachi, warns of hazardous days (AQI above 300 on the US EPA scale), explains every forecast with SHAP, and turns it into English and Urdu health advice.
 
-Data Science course project, SZABIST University Karachi. Farhan Bashir (2312407). Submitted to Sir Ahsan Nisar.
+Data Science course project, SZABIST University Karachi, by Farhan Bashir (2312407), Zubair Khan (2312267) and Syed Muhammad Asghar. Submitted to Sir Ahsan Nisar.
 
-**Live dashboard:** https://saansgit-uhebsjzld3rfqxupnygsop.streamlit.app/ · **Power BI version:** [powerbi/SAANS.pbix](powerbi/SAANS.pbix) ([how to open it](powerbi/README.md)) · **Final report:** [SAANS_Final_Report.docx](reports/SAANS_Final_Report.docx)
+**Live dashboard:** https://saansgit-uhebsjzld3rfqxupnygsop.streamlit.app/ · **Power BI version:** [powerbi/SAANS.pbix](powerbi/SAANS.pbix) ([how to open it](powerbi/README.md))
 
 ![SAANS dashboard](reports/figures/dashboard_top.png)
 
@@ -44,7 +44,7 @@ Data Science course project, SZABIST University Karachi. Farhan Bashir (2312407)
 | AI Smog Explainer, English and Urdu, guardrails, cached | Yes: number check, template fallback, cache | notebook 06, `saans/advisory.py` |
 | Streamlit dashboard: map, 48 h chart with band, "Why today?", what-if, advisory, data-quality tab | Yes, plus live mode and a cleaned-data browser; also as a Power BI report | `app/streamlit_app.py`, `powerbi/` |
 | Coverage map (uneven sensors, data equity) | Yes | notebook 01 `sensor_map.png`; dashboard Data quality tab |
-| Final report and slides | Yes (the slides are submitted separately) | `reports/SAANS_Final_Report.docx` |
+| Final report and slides | Yes: a long report and a research paper in IEEE format, submitted on the course portal; slides submitted separately | |
 | Publish the cleaned dataset on Kaggle | Not done (needs the author's Kaggle account); the CSVs are ready in `data/processed/csv/` | |
 
 ## Results
@@ -124,6 +124,6 @@ app/              Streamlit dashboard + its data (daily forecasts, advisories, l
 powerbi/          Power BI version of the dashboard (SAANS.pbix, the PBIP project, its tables and build scripts)
 data/             interim/ parsed sources, processed/ cleaned data + CSVs, llm_cache/ (see data/README.md)
 models/           trained LightGBM models and model card
-reports/          Data Quality Report, findings log, evaluation tables, figures, final report
+reports/          Data Quality Report, findings log, evaluation tables, figures
 docs/             how the data was fetched and cleaned (DATA_PIPELINE.md)
 ```
