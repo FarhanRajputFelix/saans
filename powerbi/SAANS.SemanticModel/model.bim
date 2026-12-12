@@ -1,1655 +1,198 @@
 {
-  "compatibilityLevel": 1606,
+  "name": "SAANS",
+  "compatibilityLevel": 1567,
   "model": {
-    "annotations": [
-      {
-        "name": "__PBI_TimeIntelligenceEnabled",
-        "value": "0"
-      },
-      {
-        "name": "PBI_QueryOrder",
-        "value": "[\"Forecasts\", \"Issues\", \"Cities\", \"Drivers\", \"WhatIf\", \"Chart\", \"MapPoints\", \"Categories\", \"Model accuracy\", \"Hazard warnings\", \"Fire ablation\", \"SHAP shares\", \"Data received\", \"Cleaning steps\", \"Sensors\", \"Raw records\", \"Sensor map\", \"Live status\", \"Cleaned hourly\"]"
-      },
-      {
-        "name": "PBI_ProTooling",
-        "value": "[\"DevMode\"]"
-      }
-    ],
     "culture": "en-US",
-    "cultures": [
-      {
-        "name": "en-US",
-        "linguisticMetadata": {
-          "content": {
-            "Entities": {
-              "cities.city": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cities",
-                    "ConceptualProperty": "City"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "City": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.blh_imputed": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "blh_imputed"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "BLH imputed": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.boundary_layer_height": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "boundary_layer_height"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Mixing height m": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.extreme_event": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "extreme_event"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Extreme event": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.fires_300km": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "fires_300km"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Fires within 300 km": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.fireworks_night": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "fireworks_night"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Fireworks night": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.long_gap": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "long_gap"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "In long gap": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.pm10": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "pm10"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "PM10": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.pm25": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "pm25"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "PM2.5": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.pm25_interpolated": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "pm25_interpolated"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Interpolated": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.pm25_source": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "pm25_source"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "PM2.5 source": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.relative_humidity_2m": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "relative_humidity_2m"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Humidity %": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.temperature_2m": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "temperature_2m"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Temp °C": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.time_pkt": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "time_pkt"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Time (PKT)": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaned_hourly.wind_speed_10m": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaned hourly",
-                    "ConceptualProperty": "wind_speed_10m"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Wind m/s": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaning_steps.action": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaning steps",
-                    "ConceptualProperty": "action"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Action": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaning_steps.note": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaning steps",
-                    "ConceptualProperty": "note"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Note": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaning_steps.removed": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaning steps",
-                    "ConceptualProperty": "removed"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Removed": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaning_steps.rows_after": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaning steps",
-                    "ConceptualProperty": "rows_after"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "After": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaning_steps.rows_before": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaning steps",
-                    "ConceptualProperty": "rows_before"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Before": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaning_steps.source": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaning steps",
-                    "ConceptualProperty": "source"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Source": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "cleaning_steps.step": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Cleaning steps",
-                    "ConceptualProperty": "step"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Step": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "fire_ablation.hours": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Fire ablation",
-                    "ConceptualProperty": "hours"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Test hours": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "fire_ablation.mae_change_from_fires": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Fire ablation",
-                    "ConceptualProperty": "MAE_change_from_fires"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Change from fires": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "fire_ablation.mae_with_fires": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Fire ablation",
-                    "ConceptualProperty": "MAE_with_fires"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "MAE with fire features": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "fire_ablation.mae_without_fires": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Fire ablation",
-                    "ConceptualProperty": "MAE_without_fires"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "MAE without": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "fire_ablation.season": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Fire ablation",
-                    "ConceptualProperty": "season"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Season": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "fire_ablation.subset": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Fire ablation",
-                    "ConceptualProperty": "subset"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Hours": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "forecasts.advisory_english": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Forecasts",
-                    "ConceptualProperty": "Advisory English"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Health advisory (English)": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "forecasts.advisory_urdu": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Forecasts",
-                    "ConceptualProperty": "Advisory Urdu"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "صحت سے متعلق ہدایات (Urdu)": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "forecasts.aqi_next_24_h": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Forecasts",
-                    "ConceptualProperty": "AQI next 24 h"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "US EPA AQI": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "forecasts.chance_aqi_above_300": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Forecasts",
-                    "ConceptualProperty": "Chance AQI above 300"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Chance AQI > 300": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "forecasts.forecast_2448_h": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Forecasts",
-                    "ConceptualProperty": "Forecast 24-48 h"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Next 24-48 h (µg/m³)": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "forecasts.forecast_details": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Forecasts",
-                    "ConceptualProperty": "Forecast details"
-                  }
-                },
-                "State": "Generated"
-              },
-              "forecasts.forecast_next_24_h": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Forecasts",
-                    "ConceptualProperty": "Forecast next 24 h"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Forecast next 24 h (µg/m³)": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "forecasts.last_24_h": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Forecasts",
-                    "ConceptualProperty": "Last 24 h"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Last 24 h (µg/m³)": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "forecasts.risk_level": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Forecasts",
-                    "ConceptualProperty": "Risk level"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Risk level (US EPA)": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "forecasts.why_caption": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Forecasts",
-                    "ConceptualProperty": "Why caption"
-                  }
-                },
-                "State": "Generated"
-              },
-              "hazard_warnings.f1": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Hazard warnings",
-                    "ConceptualProperty": "F1"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "F1": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "hazard_warnings.false_alarm_rate": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Hazard warnings",
-                    "ConceptualProperty": "false_alarm_rate"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "False alarm rate": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "hazard_warnings.false_alarm_ratio": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Hazard warnings",
-                    "ConceptualProperty": "false_alarm_ratio"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "False alarm ratio": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "hazard_warnings.hazardous_hours": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Hazard warnings",
-                    "ConceptualProperty": "hazardous_hours"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Hazardous hours": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "hazard_warnings.hit_rate": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Hazard warnings",
-                    "ConceptualProperty": "hit_rate"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Hit rate": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "hazard_warnings.method": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Hazard warnings",
-                    "ConceptualProperty": "method"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Method": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "hazard_warnings.season": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Hazard warnings",
-                    "ConceptualProperty": "season"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Season": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "model_accuracy.city": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Model accuracy",
-                    "ConceptualProperty": "city"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "City": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "model_accuracy.horizon": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Model accuracy",
-                    "ConceptualProperty": "horizon"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Horizon": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "model_accuracy.hours": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Model accuracy",
-                    "ConceptualProperty": "hours"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Hours": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "model_accuracy.mae_model": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Model accuracy",
-                    "ConceptualProperty": "MAE_model"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "MAE SAANS": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "model_accuracy.mae_persistence": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Model accuracy",
-                    "ConceptualProperty": "MAE_persistence"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "MAE persistence": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "model_accuracy.mae_seasonal": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Model accuracy",
-                    "ConceptualProperty": "MAE_seasonal"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "MAE seasonal avg": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "model_accuracy.mean_pm25": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Model accuracy",
-                    "ConceptualProperty": "mean_pm25"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Mean PM2.5": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "model_accuracy.season": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Model accuracy",
-                    "ConceptualProperty": "season"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Season": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "model_accuracy.skill_vs_persistence": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Model accuracy",
-                    "ConceptualProperty": "skill_vs_persistence"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Skill": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "sensors.hours_kept": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Sensors",
-                    "ConceptualProperty": "hours_kept"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Sensor-hours kept": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "sensors.hours_received": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Sensors",
-                    "ConceptualProperty": "hours_received"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Sensor-hours received": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "sensors.provider": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Sensors",
-                    "ConceptualProperty": "provider"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Provider": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "sensors.sensors_kept": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Sensors",
-                    "ConceptualProperty": "sensors_kept"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Kept": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "sensors.sensors_received": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Sensors",
-                    "ConceptualProperty": "sensors_received"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Sensors received": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "sensors.sensors_rejected": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "Sensors",
-                    "ConceptualProperty": "sensors_rejected"
-                  }
-                },
-                "State": "Generated",
-                "Terms": [
-                  {
-                    "Rejected": {
-                      "Source": {
-                        "Agent": "PowerBI.VisualColumnRename",
-                        "Type": "External"
-                      },
-                      "State": "Suggested",
-                      "Weight": 0.9
-                    }
-                  }
-                ]
-              },
-              "whatif.whatif_text": {
-                "Definition": {
-                  "Binding": {
-                    "ConceptualEntity": "WhatIf",
-                    "ConceptualProperty": "What-if text"
-                  }
-                },
-                "State": "Generated"
-              }
-            },
-            "Language": "en-US",
-            "Version": "2.0.0"
-          },
-          "contentType": "json"
-        }
-      }
-    ],
     "dataAccessOptions": {
       "fastCombine": true,
       "legacyRedirects": true,
       "returnErrorValuesAsNull": true
     },
     "defaultPowerBIDataSourceVersion": "powerBI_V3",
-    "relationships": [
-      {
-        "name": "d00cc061-97c7-5ebb-b03b-140d10152896",
-        "fromColumn": "issue_key",
-        "fromTable": "Forecasts",
-        "toColumn": "issue_key",
-        "toTable": "Issues"
-      },
-      {
-        "name": "ddf58937-95d8-5daa-8e6f-1771dd14aefd",
-        "fromColumn": "city",
-        "fromTable": "Forecasts",
-        "toColumn": "city_key",
-        "toTable": "Cities"
-      },
-      {
-        "name": "9cbea141-22dc-59b3-803a-52f0a726f301",
-        "fromColumn": "forecast_id",
-        "fromTable": "Drivers",
-        "toColumn": "forecast_id",
-        "toTable": "Forecasts"
-      },
-      {
-        "name": "6522162f-6f74-5fcc-8685-47fe49dd5d46",
-        "fromColumn": "forecast_id",
-        "fromTable": "WhatIf",
-        "toColumn": "forecast_id",
-        "toTable": "Forecasts"
-      },
-      {
-        "name": "63e118b1-89eb-53ea-8667-3531008d236b",
-        "fromColumn": "forecast_id",
-        "fromTable": "Chart",
-        "toColumn": "forecast_id",
-        "toTable": "Forecasts"
-      },
-      {
-        "name": "26deb8ae-9659-56ec-a01e-928198ffd2fc",
-        "fromColumn": "issue_key",
-        "fromTable": "MapPoints",
-        "toColumn": "issue_key",
-        "toTable": "Issues"
-      }
-    ],
     "sourceQueryCulture": "en-US",
     "tables": [
       {
         "name": "Forecasts",
-        "annotations": [
-          {
-            "name": "PBI_ResultType",
-            "value": "Table"
-          }
-        ],
         "columns": [
           {
             "name": "forecast_id",
             "dataType": "string",
-            "lineageTag": "a051ea75-ab13-47c7-bd03-660be4195a15",
             "sourceColumn": "forecast_id",
             "summarizeBy": "none"
           },
           {
             "name": "issue_key",
             "dataType": "string",
-            "lineageTag": "cb5367cf-b8dc-47fb-b897-da32618179ca",
             "sourceColumn": "issue_key",
             "summarizeBy": "none"
           },
           {
             "name": "mode",
             "dataType": "string",
-            "lineageTag": "387fc315-6b23-4a99-bc5c-21cdd571bf07",
             "sourceColumn": "mode",
             "summarizeBy": "none"
           },
           {
             "name": "season",
             "dataType": "string",
-            "lineageTag": "f5a93865-7505-4dba-bf64-8b6c5e133113",
             "sourceColumn": "season",
             "summarizeBy": "none"
           },
           {
             "name": "city",
             "dataType": "string",
-            "lineageTag": "4b8213de-5c33-4c8a-8ff2-21c7d1ab3134",
             "sourceColumn": "city",
             "summarizeBy": "none"
           },
           {
             "name": "date",
             "dataType": "dateTime",
-            "formatString": "d mmm yyyy",
-            "lineageTag": "b70c3307-d4e4-45d1-956b-b0b59638d258",
             "sourceColumn": "date",
-            "summarizeBy": "none"
+            "summarizeBy": "none",
+            "formatString": "d mmm yyyy"
           },
           {
             "name": "issued_pkt",
             "dataType": "dateTime",
-            "formatString": "d mmm yyyy HH:mm",
-            "lineageTag": "25756297-5f8a-4499-b70b-b2484816765a",
             "sourceColumn": "issued_pkt",
-            "summarizeBy": "none"
+            "summarizeBy": "none",
+            "formatString": "d mmm yyyy HH:mm"
           },
           {
             "name": "last_24h",
             "dataType": "double",
-            "formatString": "0",
-            "lineageTag": "a397ae83-24d1-45f4-bbda-8ed3f151fabb",
             "sourceColumn": "last_24h",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0"
           },
           {
             "name": "forecast_24h",
             "dataType": "double",
-            "formatString": "0",
-            "lineageTag": "77d96c76-e331-4c78-9efe-46cd2094177e",
             "sourceColumn": "forecast_24h",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0"
           },
           {
             "name": "q10",
             "dataType": "double",
-            "lineageTag": "ae6cabc7-f726-4356-b27d-f60580d5a025",
             "sourceColumn": "q10",
             "summarizeBy": "sum"
           },
           {
             "name": "q90",
             "dataType": "double",
-            "lineageTag": "67f01f29-fb4a-4948-9d38-d9227e6fefb8",
             "sourceColumn": "q90",
             "summarizeBy": "sum"
           },
           {
             "name": "aqi",
             "dataType": "double",
-            "formatString": "0",
-            "lineageTag": "2d47427e-aa60-4fa8-9cbc-ce20e5b4fb0b",
             "sourceColumn": "aqi",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0"
           },
           {
             "name": "category",
             "dataType": "string",
-            "lineageTag": "6671cd3a-ec9a-4013-9210-ff5452199c00",
             "sourceColumn": "category",
             "summarizeBy": "none"
           },
           {
             "name": "category_short",
             "dataType": "string",
-            "lineageTag": "bcb3780d-bc2f-4d05-b29e-a408ae9537d6",
             "sourceColumn": "category_short",
             "summarizeBy": "none"
           },
           {
             "name": "category_color",
             "dataType": "string",
-            "lineageTag": "6b1cc1fd-f0c0-419e-bd98-0aa85f2ceb49",
             "sourceColumn": "category_color",
             "summarizeBy": "none"
           },
           {
             "name": "category_text_color",
             "dataType": "string",
-            "lineageTag": "06971be7-cb84-48a1-9197-85c875c51808",
             "sourceColumn": "category_text_color",
             "summarizeBy": "none"
           },
           {
             "name": "hazard_prob",
             "dataType": "double",
-            "lineageTag": "58238f66-b976-4379-922a-605d13fbafde",
             "sourceColumn": "hazard_prob",
             "summarizeBy": "sum"
           },
           {
             "name": "forecast_48h",
             "dataType": "double",
-            "formatString": "0",
-            "lineageTag": "f9248c07-432e-4398-aad1-d50f17236545",
             "sourceColumn": "forecast_48h",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0"
           },
           {
             "name": "f48_aqi",
             "dataType": "double",
-            "lineageTag": "7950138e-f5a2-4b90-846b-6326b5990600",
             "sourceColumn": "f48_aqi",
             "summarizeBy": "sum"
           },
           {
             "name": "f48_category",
             "dataType": "string",
-            "lineageTag": "3dca2599-f94c-404f-add1-8fb6080ece4b",
             "sourceColumn": "f48_category",
             "summarizeBy": "none"
           },
           {
             "name": "observed_next_24h",
             "dataType": "double",
-            "lineageTag": "e1c1844c-c9f1-4581-9916-ce20276fc882",
             "sourceColumn": "observed_next_24h",
             "summarizeBy": "sum"
           },
           {
             "name": "observed_aqi",
             "dataType": "double",
-            "lineageTag": "1875e108-e347-41eb-84a5-ac364dfbbf10",
             "sourceColumn": "observed_aqi",
             "summarizeBy": "sum"
           },
           {
             "name": "observed_category",
             "dataType": "string",
-            "lineageTag": "0012d961-383a-4b4b-ae7b-0b6424746e8d",
             "sourceColumn": "observed_category",
             "summarizeBy": "none"
           },
           {
             "name": "error_24h",
             "dataType": "double",
-            "lineageTag": "f2b793de-2fb2-463a-8c08-f9f163c6aa70",
             "sourceColumn": "error_24h",
             "summarizeBy": "sum"
           },
           {
             "name": "typical_level",
             "dataType": "double",
-            "lineageTag": "7f626da2-4c8d-4c8a-bf99-24f311cfe34b",
             "sourceColumn": "typical_level",
             "summarizeBy": "sum"
           },
           {
             "name": "top_drivers",
             "dataType": "string",
-            "lineageTag": "2d0b0fd1-47d0-4326-a335-ce7cb04d4490",
             "sourceColumn": "top_drivers",
             "summarizeBy": "none"
           },
           {
             "name": "advisory_english",
             "dataType": "string",
-            "lineageTag": "3306b930-ed00-4703-8149-510fb19f9094",
             "sourceColumn": "advisory_english",
             "summarizeBy": "none"
           },
           {
             "name": "advisory_urdu",
             "dataType": "string",
-            "lineageTag": "747efedf-9292-4540-8e4c-9e796bb1ca05",
             "sourceColumn": "advisory_urdu",
             "summarizeBy": "none"
           },
           {
             "name": "advisory_source",
             "dataType": "string",
-            "lineageTag": "34598752-d5b4-4b2a-bd54-d4a3a72130b3",
             "sourceColumn": "advisory_source",
             "summarizeBy": "none"
-          }
-        ],
-        "lineageTag": "bf405633-ee6a-4bde-81fa-531fcf7d066b",
-        "measures": [
-          {
-            "name": "Forecast next 24 h",
-            "expression": "AVERAGE(Forecasts[forecast_24h])",
-            "formatString": "0",
-            "lineageTag": "cf6e9554-5190-453d-97ae-8f63b9f8f604"
-          },
-          {
-            "name": "Forecast 24-48 h",
-            "expression": "AVERAGE(Forecasts[forecast_48h])",
-            "formatString": "0",
-            "lineageTag": "1c076e69-0426-429c-82d4-9955b789cde2"
-          },
-          {
-            "name": "Last 24 h",
-            "expression": "AVERAGE(Forecasts[last_24h])",
-            "formatString": "0",
-            "lineageTag": "5a859805-2357-4687-b3a7-dc013031a107"
-          },
-          {
-            "name": "AQI next 24 h",
-            "expression": "AVERAGE(Forecasts[aqi])",
-            "formatString": "0",
-            "lineageTag": "d67f8aa8-10f5-47b6-8bc7-9d8f8694f55a"
-          },
-          {
-            "name": "Risk level",
-            "expression": "SELECTEDVALUE(Forecasts[category_short])",
-            "lineageTag": "bc6c0b06-f413-421a-acee-f8f0c28cdbd8"
-          },
-          {
-            "name": "Category colour",
-            "expression": "SELECTEDVALUE(Forecasts[category_color], \"#1b2029\")",
-            "lineageTag": "adb3ce94-05d9-4ff0-bd7e-5a4ab8e6d4dc"
-          },
-          {
-            "name": "Category text colour",
-            "expression": "SELECTEDVALUE(Forecasts[category_text_color], \"#f0efec\")",
-            "lineageTag": "04805994-b388-4006-9ccd-e4bdca16f125"
-          },
-          {
-            "name": "Chance AQI above 300",
-            "expression": "AVERAGE(Forecasts[hazard_prob])",
-            "formatString": "0%",
-            "lineageTag": "89ff7be8-5f96-45c1-b677-bb8d864a573a"
-          },
-          {
-            "name": "80% range",
-            "expression": "IF(HASONEVALUE(Forecasts[forecast_id]), FORMAT(AVERAGE(Forecasts[q10]), \"0\") & \" to \" & FORMAT(AVERAGE(Forecasts[q90]), \"0\") & \" µg/m³\")",
-            "lineageTag": "767e0667-f74b-4297-9f34-d90a8406f35f"
-          },
-          {
-            "name": "Typical level",
-            "expression": "AVERAGE(Forecasts[typical_level])",
-            "formatString": "0",
-            "lineageTag": "b39b7ed3-d441-4a50-b4b3-1c697221b87c"
-          },
-          {
-            "name": "Observed next 24 h",
-            "expression": "AVERAGE(Forecasts[observed_next_24h])",
-            "formatString": "0",
-            "lineageTag": "ddc6bf33-7b6d-4e6d-9865-880b3ad47774"
-          },
-          {
-            "name": "City headline",
-            "expression": "IF(HASONEVALUE(Forecasts[forecast_id]), SELECTEDVALUE(Cities[City]) & \": \" & FORMAT([Forecast next 24 h], \"0\") & \" µg/m³ next 24 h · US EPA AQI \" & FORMAT([AQI next 24 h], \"0\") & \" · \" & [Risk level] & \" · chance of AQI > 300: \" & FORMAT([Chance AQI above 300], \"0%\"), \"Select one city\")",
-            "lineageTag": "b62bb5f7-f6fe-4cd1-8bd2-3532c67bf63e"
-          },
-          {
-            "name": "Forecast details",
-            "expression": "IF(HASONEVALUE(Forecasts[forecast_id]), \"80% range \" & [80% range] & \" · last 24 h \" & FORMAT([Last 24 h], \"0\") & \" · the 24 hours after that: \" & FORMAT([Forecast 24-48 h], \"0\") & \" µg/m³ (\" & SELECTEDVALUE(Forecasts[f48_category]) & \")\")",
-            "lineageTag": "f4052f23-4f30-467d-b8f9-b7a35173d1b7"
-          },
-          {
-            "name": "Why caption",
-            "expression": "IF(HASONEVALUE(Forecasts[forecast_id]), \"Typical level \" & FORMAT([Typical level], \"0\") & \" µg/m³ + driver contributions = \" & FORMAT([Forecast next 24 h], \"0\") & \" µg/m³. Strongest single factors: \" & SELECTEDVALUE(Forecasts[top_drivers]) & \". SHAP shows what the model relied on: statistical, not a chemical source measurement.\")",
-            "lineageTag": "b83670fc-b277-4290-b155-26a79137b4f0"
-          },
-          {
-            "name": "Replay check",
-            "expression": "IF(HASONEVALUE(Forecasts[forecast_id]), IF(ISBLANK([Observed next 24 h]), \"No complete observation for the next 24 hours.\", \"What actually happened: the next 24 hours averaged \" & FORMAT([Observed next 24 h], \"0\") & \" µg/m³ (AQI \" & FORMAT(AVERAGE(Forecasts[observed_aqi]), \"0\") & \", \" & SELECTEDVALUE(Forecasts[observed_category]) & \"). Forecast error: \" & FORMAT([Forecast next 24 h] - [Observed next 24 h], \"+0;-0;0\") & \" µg/m³.\"))",
-            "lineageTag": "321dea13-2344-460c-b589-a830cb8dacb1"
-          },
-          {
-            "name": "Advisory English",
-            "expression": "SELECTEDVALUE(Forecasts[advisory_english])",
-            "lineageTag": "862bf095-4f15-4604-b9d5-94509d59512b"
-          },
-          {
-            "name": "Advisory Urdu",
-            "expression": "SELECTEDVALUE(Forecasts[advisory_urdu])",
-            "lineageTag": "0b64f931-bb1a-4182-afb3-21accad2517f"
-          },
-          {
-            "name": "Advisory source",
-            "expression": "IF(HASONEVALUE(Forecasts[forecast_id]), \"Source: \" & SELECTEDVALUE(Forecasts[advisory_source]))",
-            "lineageTag": "b0c3021d-e9de-4722-b117-9dbd27d4ac41"
-          },
-          {
-            "name": "Mean absolute error",
-            "expression": "AVERAGEX(FILTER(Forecasts, NOT ISBLANK(Forecasts[error_24h])), ABS(Forecasts[error_24h]))",
-            "formatString": "0.0",
-            "lineageTag": "c7172eab-2956-4466-bfee-697bb3745e45"
           }
         ],
         "partitions": [
@@ -1657,6 +200,7 @@
             "name": "Forecasts",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/forecasts.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -1668,65 +212,137 @@
                 "    #\"Kept valid probabilities\" = Table.SelectRows(#\"Trimmed text\", each [hazard_prob] = null or ([hazard_prob] >= 0 and [hazard_prob] <= 1))",
                 "in",
                 "    #\"Kept valid probabilities\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Issues",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
         ],
+        "measures": [
+          {
+            "name": "Forecast next 24 h",
+            "expression": "AVERAGE(Forecasts[forecast_24h])",
+            "formatString": "0"
+          },
+          {
+            "name": "Forecast 24-48 h",
+            "expression": "AVERAGE(Forecasts[forecast_48h])",
+            "formatString": "0"
+          },
+          {
+            "name": "Last 24 h",
+            "expression": "AVERAGE(Forecasts[last_24h])",
+            "formatString": "0"
+          },
+          {
+            "name": "AQI next 24 h",
+            "expression": "AVERAGE(Forecasts[aqi])",
+            "formatString": "0"
+          },
+          {
+            "name": "Risk level",
+            "expression": "SELECTEDVALUE(Forecasts[category_short])"
+          },
+          {
+            "name": "Category colour",
+            "expression": "SELECTEDVALUE(Forecasts[category_color], \"#1b2029\")"
+          },
+          {
+            "name": "Category text colour",
+            "expression": "SELECTEDVALUE(Forecasts[category_text_color], \"#f0efec\")"
+          },
+          {
+            "name": "Chance AQI above 300",
+            "expression": "AVERAGE(Forecasts[hazard_prob])",
+            "formatString": "0%"
+          },
+          {
+            "name": "80% range",
+            "expression": "IF(HASONEVALUE(Forecasts[forecast_id]), FORMAT(AVERAGE(Forecasts[q10]), \"0\") & \" to \" & FORMAT(AVERAGE(Forecasts[q90]), \"0\") & \" µg/m³\")"
+          },
+          {
+            "name": "Typical level",
+            "expression": "AVERAGE(Forecasts[typical_level])",
+            "formatString": "0"
+          },
+          {
+            "name": "Observed next 24 h",
+            "expression": "AVERAGE(Forecasts[observed_next_24h])",
+            "formatString": "0"
+          },
+          {
+            "name": "City headline",
+            "expression": "IF(HASONEVALUE(Forecasts[forecast_id]), SELECTEDVALUE(Cities[City]) & \": \" & FORMAT([Forecast next 24 h], \"0\") & \" µg/m³ next 24 h · US EPA AQI \" & FORMAT([AQI next 24 h], \"0\") & \" · \" & [Risk level] & \" · chance of AQI > 300: \" & FORMAT([Chance AQI above 300], \"0%\"), \"Select one city\")"
+          },
+          {
+            "name": "Forecast details",
+            "expression": "IF(HASONEVALUE(Forecasts[forecast_id]), \"80% range \" & [80% range] & \" · last 24 h \" & FORMAT([Last 24 h], \"0\") & \" · the 24 hours after that: \" & FORMAT([Forecast 24-48 h], \"0\") & \" µg/m³ (\" & SELECTEDVALUE(Forecasts[f48_category]) & \")\")"
+          },
+          {
+            "name": "Why caption",
+            "expression": "IF(HASONEVALUE(Forecasts[forecast_id]), \"Typical level \" & FORMAT([Typical level], \"0\") & \" µg/m³ + driver contributions = \" & FORMAT([Forecast next 24 h], \"0\") & \" µg/m³. Strongest single factors: \" & SELECTEDVALUE(Forecasts[top_drivers]) & \". SHAP shows what the model relied on: statistical, not a chemical source measurement.\")"
+          },
+          {
+            "name": "Replay check",
+            "expression": "IF(HASONEVALUE(Forecasts[forecast_id]), IF(ISBLANK([Observed next 24 h]), \"No complete observation for the next 24 hours.\", \"What actually happened: the next 24 hours averaged \" & FORMAT([Observed next 24 h], \"0\") & \" µg/m³ (AQI \" & FORMAT(AVERAGE(Forecasts[observed_aqi]), \"0\") & \", \" & SELECTEDVALUE(Forecasts[observed_category]) & \"). Forecast error: \" & FORMAT([Forecast next 24 h] - [Observed next 24 h], \"+0;-0;0\") & \" µg/m³.\"))"
+          },
+          {
+            "name": "Advisory English",
+            "expression": "SELECTEDVALUE(Forecasts[advisory_english])"
+          },
+          {
+            "name": "Advisory Urdu",
+            "expression": "SELECTEDVALUE(Forecasts[advisory_urdu])"
+          },
+          {
+            "name": "Advisory source",
+            "expression": "IF(HASONEVALUE(Forecasts[forecast_id]), \"Source: \" & SELECTEDVALUE(Forecasts[advisory_source]))"
+          },
+          {
+            "name": "Mean absolute error",
+            "expression": "AVERAGEX(FILTER(Forecasts, NOT ISBLANK(Forecasts[error_24h])), ABS(Forecasts[error_24h]))",
+            "formatString": "0.0"
+          }
+        ]
+      },
+      {
+        "name": "Issues",
         "columns": [
           {
             "name": "issue_key",
             "dataType": "string",
-            "lineageTag": "ebba3dd5-df99-4469-90b8-18a816f686f6",
             "sourceColumn": "issue_key",
             "summarizeBy": "none"
           },
           {
             "name": "mode",
             "dataType": "string",
-            "lineageTag": "a573d2ed-c666-4665-bb11-d52fa20fcb5b",
             "sourceColumn": "mode",
             "summarizeBy": "none"
           },
           {
             "name": "season",
             "dataType": "string",
-            "lineageTag": "c7ed3170-823a-4eee-8c12-3947f3d33890",
             "sourceColumn": "season",
             "summarizeBy": "none"
           },
           {
             "name": "date",
             "dataType": "dateTime",
-            "formatString": "d mmm yyyy",
-            "lineageTag": "4257d973-11d7-4835-b9be-7f7e4e2578fa",
             "sourceColumn": "date",
-            "summarizeBy": "none"
+            "summarizeBy": "none",
+            "formatString": "d mmm yyyy"
           },
           {
             "name": "issued_pkt",
             "dataType": "dateTime",
-            "formatString": "d mmm yyyy HH:mm",
-            "lineageTag": "461815bb-c52d-48e2-bf3d-db1034a2e0e7",
             "sourceColumn": "issued_pkt",
-            "summarizeBy": "none"
-          }
-        ],
-        "lineageTag": "54f3640b-12e1-4524-9b68-d31d6f4bc179",
-        "measures": [
-          {
-            "name": "Issued",
-            "expression": "\"Issued \" & FORMAT(MAX(Issues[issued_pkt]), \"ddd d mmm yyyy, HH:mm\") & \" PKT\"",
-            "lineageTag": "62234edc-46a6-4bf7-9e2c-d171f94c5b7a"
+            "summarizeBy": "none",
+            "formatString": "d mmm yyyy HH:mm"
           }
         ],
         "partitions": [
@@ -1734,6 +350,7 @@
             "name": "Issues",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/issues.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -1741,75 +358,74 @@
                 "    #\"Changed type\" = Table.TransformColumnTypes(Headers, {{\"issue_key\", type text}, {\"mode\", type text}, {\"season\", type text}, {\"date\", type date}, {\"issued_pkt\", type datetime}}, \"en-US\")",
                 "in",
                 "    #\"Changed type\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Cities",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
         ],
+        "measures": [
+          {
+            "name": "Issued",
+            "expression": "\"Issued \" & FORMAT(MAX(Issues[issued_pkt]), \"ddd d mmm yyyy, HH:mm\") & \" PKT\""
+          }
+        ]
+      },
+      {
+        "name": "Cities",
         "columns": [
           {
             "name": "city_key",
             "dataType": "string",
-            "lineageTag": "cc405f2d-678a-4693-813e-57835acc9dbf",
             "sourceColumn": "city_key",
             "summarizeBy": "none"
           },
           {
             "name": "City",
             "dataType": "string",
-            "lineageTag": "96ec8b70-d482-47de-8452-149f5d7a2daa",
-            "sortByColumn": "order",
             "sourceColumn": "City",
-            "summarizeBy": "none"
+            "summarizeBy": "none",
+            "sortByColumn": "order"
           },
           {
             "name": "latitude",
-            "dataCategory": "Latitude",
             "dataType": "double",
-            "lineageTag": "dd74efa0-b562-444e-b923-3bda23038418",
             "sourceColumn": "latitude",
-            "summarizeBy": "none"
+            "summarizeBy": "none",
+            "dataCategory": "Latitude"
           },
           {
             "name": "longitude",
-            "dataCategory": "Longitude",
             "dataType": "double",
-            "lineageTag": "19e6322f-c32d-40f1-bfbc-c52d5f83024e",
             "sourceColumn": "longitude",
-            "summarizeBy": "none"
+            "summarizeBy": "none",
+            "dataCategory": "Longitude"
           },
           {
             "name": "in_training",
             "dataType": "string",
-            "lineageTag": "fd756743-b3e7-47bc-891e-24fba52e9d7d",
             "sourceColumn": "in_training",
             "summarizeBy": "none"
           },
           {
             "name": "order",
             "dataType": "int64",
-            "expression": "SWITCH(Cities[city_key], \"lahore\", 1, \"faisalabad\", 2, \"multan\", 3, \"islamabad\", 4, 5)",
-            "isHidden": true,
-            "lineageTag": "5726298f-0202-4f3e-9512-af10bb9ead1f",
+            "type": "calculated",
             "summarizeBy": "none",
-            "type": "calculated"
+            "isHidden": true,
+            "expression": "SWITCH(Cities[city_key], \"lahore\", 1, \"faisalabad\", 2, \"multan\", 3, \"islamabad\", 4, 5)"
           }
         ],
-        "lineageTag": "24347d18-4ec0-4b5f-a9bd-9e99de02cafd",
         "partitions": [
           {
             "name": "Cities",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/cities.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -1817,64 +433,49 @@
                 "    #\"Changed type\" = Table.TransformColumnTypes(Headers, {{\"city_key\", type text}, {\"City\", type text}, {\"latitude\", type number}, {\"longitude\", type number}, {\"in_training\", type text}}, \"en-US\")",
                 "in",
                 "    #\"Changed type\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Drivers",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
-        ],
+        ]
+      },
+      {
+        "name": "Drivers",
         "columns": [
           {
             "name": "forecast_id",
             "dataType": "string",
-            "lineageTag": "54cbbeb6-88fd-4acc-b7d9-93dc4d618f6d",
             "sourceColumn": "forecast_id",
             "summarizeBy": "none"
           },
           {
             "name": "driver_group",
             "dataType": "string",
-            "lineageTag": "677c19e7-0b1b-45c9-b999-1debedb141a4",
             "sourceColumn": "driver_group",
             "summarizeBy": "none"
           },
           {
             "name": "ug_m3",
             "dataType": "double",
-            "lineageTag": "5b65d4f0-47fd-49e4-883f-da1c2b39862a",
             "sourceColumn": "ug_m3",
             "summarizeBy": "sum"
           },
           {
             "name": "group_order",
             "dataType": "int64",
-            "lineageTag": "7a40f3ca-d6e5-40cd-bed5-8214c961cc0b",
             "sourceColumn": "group_order",
             "summarizeBy": "none"
           },
           {
             "name": "group_color",
             "dataType": "string",
-            "lineageTag": "01640efd-b48e-4dc9-b1fe-bb111f2a282c",
             "sourceColumn": "group_color",
             "summarizeBy": "none"
-          }
-        ],
-        "lineageTag": "1817faea-dee5-45d2-ac40-79dc20dc5352",
-        "measures": [
-          {
-            "name": "Driver contribution",
-            "expression": "SUM(Drivers[ug_m3])",
-            "formatString": "+0;-0;0",
-            "lineageTag": "a95968ab-809e-42e5-a2ec-53b48b342a12"
           }
         ],
         "partitions": [
@@ -1882,6 +483,7 @@
             "name": "Drivers",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/drivers.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -1890,88 +492,63 @@
                 "    #\"Removed empty contributions\" = Table.SelectRows(#\"Changed type\", each [ug_m3] <> null)",
                 "in",
                 "    #\"Removed empty contributions\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "WhatIf",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
         ],
+        "measures": [
+          {
+            "name": "Driver contribution",
+            "expression": "SUM(Drivers[ug_m3])",
+            "formatString": "+0;-0;0"
+          }
+        ]
+      },
+      {
+        "name": "WhatIf",
         "columns": [
           {
             "name": "forecast_id",
             "dataType": "string",
-            "lineageTag": "742b5d7b-61b4-4371-a32d-d963e746acd1",
             "sourceColumn": "forecast_id",
             "summarizeBy": "none"
           },
           {
             "name": "fire_reduction_pct",
             "dataType": "int64",
-            "lineageTag": "738b4c75-7c0f-4876-b398-c0ab3e3b2f78",
             "sourceColumn": "fire_reduction_pct",
             "summarizeBy": "none"
           },
           {
             "name": "forecast_ug_m3",
             "dataType": "double",
-            "lineageTag": "4c391b95-0c62-4ce4-9409-b179eead5b01",
             "sourceColumn": "forecast_ug_m3",
             "summarizeBy": "sum"
           },
           {
             "name": "aqi",
             "dataType": "double",
-            "formatString": "0",
-            "lineageTag": "34a7bbf9-d678-4d9b-8985-37c0b50366ed",
             "sourceColumn": "aqi",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0"
           },
           {
             "name": "category",
             "dataType": "string",
-            "lineageTag": "e100fa8f-0992-42c5-b539-1dfd82c4276f",
             "sourceColumn": "category",
             "summarizeBy": "none"
           },
           {
             "name": "category_color",
             "dataType": "string",
-            "lineageTag": "1671eac8-820d-4a5f-ac6e-fb741084b5ba",
             "sourceColumn": "category_color",
             "summarizeBy": "none"
-          }
-        ],
-        "lineageTag": "3e4f684d-479c-49aa-b216-d6f46236a17b",
-        "measures": [
-          {
-            "name": "What-if forecast",
-            "expression": "VAR r = [Fire reduction value] RETURN CALCULATE(AVERAGE(WhatIf[forecast_ug_m3]), WhatIf[fire_reduction_pct] = r)",
-            "formatString": "0",
-            "lineageTag": "6305d704-4d33-4438-9c7c-0282ccda47f4"
-          },
-          {
-            "name": "What-if AQI",
-            "expression": "VAR r = [Fire reduction value] RETURN CALCULATE(AVERAGE(WhatIf[aqi]), WhatIf[fire_reduction_pct] = r)",
-            "formatString": "0",
-            "lineageTag": "19b0fd3c-1c1e-45ef-958d-2007acb9eb53"
-          },
-          {
-            "name": "What-if text",
-            "expression": "VAR r = [Fire reduction value] VAR f = [What-if forecast] RETURN IF(HASONEVALUE(Forecasts[forecast_id]), \"With \" & r & \"% fewer upwind crop fires: \" & FORMAT(f, \"0\") & \" µg/m³, AQI \" & FORMAT([What-if AQI], \"0\") & \" (\" & CALCULATE(SELECTEDVALUE(WhatIf[category]), WhatIf[fire_reduction_pct] = r) & \"), \" & FORMAT(f - [Forecast next 24 h], \"+0;-0;0\") & \" µg/m³ against the forecast. A model-based estimate: fire features are \" & \"scaled down and the forecast recomputed, everything else fixed; fewer fires can never raise a forecast.\")",
-            "lineageTag": "259d7a7f-20dc-4ca3-8c20-2a1261e00e7a"
-          },
-          {
-            "name": "What-if colour",
-            "expression": "VAR r = [Fire reduction value] RETURN CALCULATE(SELECTEDVALUE(WhatIf[category_color], \"#1b2029\"), WhatIf[fire_reduction_pct] = r)",
-            "lineageTag": "18817f53-418f-44d8-b6e9-316ea1a16bf3"
           }
         ],
         "partitions": [
@@ -1979,6 +556,7 @@
             "name": "WhatIf",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/whatif.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -1987,116 +565,88 @@
                 "    #\"Kept valid fire reductions\" = Table.SelectRows(#\"Changed type\", each [fire_reduction_pct] >= 0 and [fire_reduction_pct] <= 100)",
                 "in",
                 "    #\"Kept valid fire reductions\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Chart",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
         ],
+        "measures": [
+          {
+            "name": "What-if forecast",
+            "expression": "VAR r = [Fire reduction value] RETURN CALCULATE(AVERAGE(WhatIf[forecast_ug_m3]), WhatIf[fire_reduction_pct] = r)",
+            "formatString": "0"
+          },
+          {
+            "name": "What-if AQI",
+            "expression": "VAR r = [Fire reduction value] RETURN CALCULATE(AVERAGE(WhatIf[aqi]), WhatIf[fire_reduction_pct] = r)",
+            "formatString": "0"
+          },
+          {
+            "name": "What-if text",
+            "expression": "VAR r = [Fire reduction value] VAR f = [What-if forecast] RETURN IF(HASONEVALUE(Forecasts[forecast_id]), \"With \" & r & \"% fewer upwind crop fires: \" & FORMAT(f, \"0\") & \" µg/m³, AQI \" & FORMAT([What-if AQI], \"0\") & \" (\" & CALCULATE(SELECTEDVALUE(WhatIf[category]), WhatIf[fire_reduction_pct] = r) & \"), \" & FORMAT(f - [Forecast next 24 h], \"+0;-0;0\") & \" µg/m³ against the forecast. A model-based estimate: fire features are \" & \"scaled down and the forecast recomputed, everything else fixed; fewer fires can never raise a forecast.\")"
+          },
+          {
+            "name": "What-if colour",
+            "expression": "VAR r = [Fire reduction value] RETURN CALCULATE(SELECTEDVALUE(WhatIf[category_color], \"#1b2029\"), WhatIf[fire_reduction_pct] = r)"
+          }
+        ]
+      },
+      {
+        "name": "Chart",
         "columns": [
           {
             "name": "forecast_id",
             "dataType": "string",
-            "lineageTag": "8876fdcf-658c-46f2-8ec7-36849eb66e9d",
             "sourceColumn": "forecast_id",
             "summarizeBy": "none"
           },
           {
             "name": "hours_from_issue",
             "dataType": "int64",
-            "lineageTag": "7695915c-ab42-41c0-9ef5-714c6b0452d0",
             "sourceColumn": "hours_from_issue",
             "summarizeBy": "none"
           },
           {
             "name": "time_pkt",
             "dataType": "dateTime",
-            "formatString": "d mmm yyyy HH:mm",
-            "lineageTag": "77a3f37d-72c3-4b13-96f4-02e6414436e9",
             "sourceColumn": "time_pkt",
-            "summarizeBy": "none"
+            "summarizeBy": "none",
+            "formatString": "d mmm yyyy HH:mm"
           },
           {
             "name": "observed",
             "dataType": "double",
-            "lineageTag": "50b912f6-176a-449c-ae3e-2328dd7cc18a",
             "sourceColumn": "observed",
             "summarizeBy": "sum"
           },
           {
             "name": "actual_after",
             "dataType": "double",
-            "lineageTag": "e0d7941e-2d60-4e0d-8481-7e7add32a895",
             "sourceColumn": "actual_after",
             "summarizeBy": "sum"
           },
           {
             "name": "forecast",
             "dataType": "double",
-            "lineageTag": "cd32e634-33fd-42d3-b137-2febbd248f7e",
             "sourceColumn": "forecast",
             "summarizeBy": "sum"
           },
           {
             "name": "band_low",
             "dataType": "double",
-            "lineageTag": "cd9bee5e-55d8-4b27-90d0-a24f9092649f",
             "sourceColumn": "band_low",
             "summarizeBy": "sum"
           },
           {
             "name": "band_high",
             "dataType": "double",
-            "lineageTag": "3e0dde68-8e24-4963-9fbf-6f3b30d831a3",
             "sourceColumn": "band_high",
             "summarizeBy": "sum"
-          }
-        ],
-        "lineageTag": "aa6fc5bb-192b-4d21-88fb-770a9df8ce30",
-        "measures": [
-          {
-            "name": "Observed (hourly)",
-            "expression": "AVERAGE(Chart[observed])",
-            "formatString": "0",
-            "lineageTag": "5d60b76a-0482-4dc6-a6c1-bd1e9f67fef2"
-          },
-          {
-            "name": "What actually happened",
-            "expression": "AVERAGE(Chart[actual_after])",
-            "formatString": "0",
-            "lineageTag": "e89bb0cd-b9af-4bb4-b918-c897f90914ee"
-          },
-          {
-            "name": "Forecast (next 48 h)",
-            "expression": "AVERAGE(Chart[forecast])",
-            "formatString": "0",
-            "lineageTag": "ce3979c2-fc5d-4d2f-91fc-25cfbf30bb34"
-          },
-          {
-            "name": "80% range low",
-            "expression": "AVERAGE(Chart[band_low])",
-            "formatString": "0",
-            "lineageTag": "53b09b48-2dbe-491d-985b-4bbd06b3d2dc"
-          },
-          {
-            "name": "80% range high",
-            "expression": "AVERAGE(Chart[band_high])",
-            "formatString": "0",
-            "lineageTag": "5328abe6-4016-494a-a297-3a07a729565c"
-          },
-          {
-            "name": "Hazardous (AQI 300)",
-            "expression": "IF(NOT ISEMPTY(Chart), 225.5)",
-            "formatString": "0",
-            "lineageTag": "27f5888e-c7d0-4ba0-af6b-12f8eccaef04"
           }
         ],
         "partitions": [
@@ -2104,6 +654,7 @@
             "name": "Chart",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/chart_hourly.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -2113,100 +664,121 @@
                 "    #\"Removed negative values\" = Table.SelectRows(#\"Removed empty hours\", each ([observed] = null or [observed] >= 0) and ([actual_after] = null or [actual_after] >= 0))",
                 "in",
                 "    #\"Removed negative values\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "MapPoints",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
         ],
+        "measures": [
+          {
+            "name": "Observed (hourly)",
+            "expression": "AVERAGE(Chart[observed])",
+            "formatString": "0"
+          },
+          {
+            "name": "What actually happened",
+            "expression": "AVERAGE(Chart[actual_after])",
+            "formatString": "0"
+          },
+          {
+            "name": "Forecast (next 48 h)",
+            "expression": "AVERAGE(Chart[forecast])",
+            "formatString": "0"
+          },
+          {
+            "name": "80% range low",
+            "expression": "AVERAGE(Chart[band_low])",
+            "formatString": "0"
+          },
+          {
+            "name": "80% range high",
+            "expression": "AVERAGE(Chart[band_high])",
+            "formatString": "0"
+          },
+          {
+            "name": "Hazardous (AQI 300)",
+            "expression": "IF(NOT ISEMPTY(Chart), 225.5)",
+            "formatString": "0"
+          }
+        ]
+      },
+      {
+        "name": "MapPoints",
         "columns": [
           {
             "name": "issue_key",
             "dataType": "string",
-            "lineageTag": "c592c5f1-6c92-4f75-83c8-82f843f3bd9d",
             "sourceColumn": "issue_key",
             "summarizeBy": "none"
           },
           {
             "name": "kind",
             "dataType": "string",
-            "lineageTag": "b9b14f08-ffa6-4261-a618-e7ceb569cd7b",
             "sourceColumn": "kind",
             "summarizeBy": "none"
           },
           {
             "name": "city",
             "dataType": "string",
-            "lineageTag": "06a8e5a3-5a03-4080-a586-59f5a861ea00",
             "sourceColumn": "city",
             "summarizeBy": "none"
           },
           {
             "name": "point_id",
             "dataType": "string",
-            "lineageTag": "74305411-3c58-4a9c-8c60-1e6bcec2a505",
             "sourceColumn": "point_id",
             "summarizeBy": "none"
           },
           {
             "name": "label",
             "dataType": "string",
-            "lineageTag": "5074ce3d-59d7-4e98-b6a5-eac528f8a799",
             "sourceColumn": "label",
             "summarizeBy": "none"
           },
           {
             "name": "latitude",
-            "dataCategory": "Latitude",
             "dataType": "double",
-            "lineageTag": "7e172133-89e3-4d5d-9d88-780312b4999c",
             "sourceColumn": "latitude",
-            "summarizeBy": "none"
+            "summarizeBy": "none",
+            "dataCategory": "Latitude"
           },
           {
             "name": "longitude",
-            "dataCategory": "Longitude",
             "dataType": "double",
-            "lineageTag": "3fff2716-9f40-43ac-8fb3-a8a1bab5906c",
             "sourceColumn": "longitude",
-            "summarizeBy": "none"
+            "summarizeBy": "none",
+            "dataCategory": "Longitude"
           },
           {
             "name": "size",
             "dataType": "double",
-            "lineageTag": "8399cf40-2d62-469f-9ab4-19fbbb3f1049",
             "sourceColumn": "size",
             "summarizeBy": "sum"
           },
           {
             "name": "legend",
             "dataType": "string",
-            "lineageTag": "8079e59b-dc25-49ed-ae4b-b0c60de8f1eb",
             "sourceColumn": "legend",
             "summarizeBy": "none"
           },
           {
             "name": "detections",
             "dataType": "double",
-            "lineageTag": "56dcf966-7123-45f3-be7c-34beb9e93c29",
             "sourceColumn": "detections",
             "summarizeBy": "sum"
           }
         ],
-        "lineageTag": "c11d9888-f0c9-463f-a3fe-b65f64115659",
         "partitions": [
           {
             "name": "MapPoints",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/map_points.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -2216,77 +788,69 @@
                 "    #\"Removed duplicate points\" = Table.Distinct(#\"Kept points inside the map\", {\"issue_key\", \"kind\", \"point_id\"})",
                 "in",
                 "    #\"Removed duplicate points\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Categories",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
-        ],
+        ]
+      },
+      {
+        "name": "Categories",
         "columns": [
           {
             "name": "category",
             "dataType": "string",
-            "lineageTag": "c29668b1-9f19-4b73-ba88-8281686dacb5",
             "sourceColumn": "category",
             "summarizeBy": "none"
           },
           {
             "name": "category_short",
             "dataType": "string",
-            "lineageTag": "14f56d49-b3f2-450a-a724-4a28c1cf9c76",
             "sourceColumn": "category_short",
             "summarizeBy": "none"
           },
           {
             "name": "category_order",
             "dataType": "int64",
-            "lineageTag": "3ef8fcb1-0ae7-482a-acc1-49a94586db78",
             "sourceColumn": "category_order",
             "summarizeBy": "none"
           },
           {
             "name": "pm25_range",
             "dataType": "string",
-            "lineageTag": "6ce45827-e436-4aea-90ce-ac6c3e7dfd0b",
             "sourceColumn": "pm25_range",
             "summarizeBy": "none"
           },
           {
             "name": "aqi_range",
             "dataType": "string",
-            "lineageTag": "bcdcc1d9-2c5c-41bf-b941-43c16ba1d9a0",
             "sourceColumn": "aqi_range",
             "summarizeBy": "none"
           },
           {
             "name": "color",
             "dataType": "string",
-            "lineageTag": "a85e80c3-7872-46d1-b1ca-10069c504f4a",
             "sourceColumn": "color",
             "summarizeBy": "none"
           },
           {
             "name": "text_color",
             "dataType": "string",
-            "lineageTag": "dc70b8f4-04df-4e87-91be-46533fa1c223",
             "sourceColumn": "text_color",
             "summarizeBy": "none"
           }
         ],
-        "lineageTag": "e4261235-e21a-47f4-8adf-35bb60926775",
         "partitions": [
           {
             "name": "Categories",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/categories.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -2294,128 +858,105 @@
                 "    #\"Changed type\" = Table.TransformColumnTypes(Headers, {{\"category\", type text}, {\"category_short\", type text}, {\"category_order\", Int64.Type}, {\"pm25_range\", type text}, {\"aqi_range\", type text}, {\"color\", type text}, {\"text_color\", type text}}, \"en-US\")",
                 "in",
                 "    #\"Changed type\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Model accuracy",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
-        ],
+        ]
+      },
+      {
+        "name": "Model accuracy",
         "columns": [
           {
             "name": "season",
             "dataType": "string",
-            "lineageTag": "c0675046-eaf7-4e18-aa74-91c134af4092",
             "sourceColumn": "season",
             "summarizeBy": "none"
           },
           {
             "name": "horizon",
             "dataType": "string",
-            "lineageTag": "915fe8b2-b038-4227-987d-69f5e4fca5f2",
             "sourceColumn": "horizon",
             "summarizeBy": "none"
           },
           {
             "name": "city",
             "dataType": "string",
-            "lineageTag": "a3b6248c-abf4-425d-b5c4-9eccbae3a74e",
             "sourceColumn": "city",
             "summarizeBy": "none"
           },
           {
             "name": "unseen_city",
             "dataType": "string",
-            "lineageTag": "09736cf0-f201-4f23-9f7b-687c44e3ca43",
             "sourceColumn": "unseen_city",
             "summarizeBy": "none"
           },
           {
             "name": "hours",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "4ba65ebc-9816-4ba6-bdf3-369e30e2a837",
             "sourceColumn": "hours",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "mean_pm25",
             "dataType": "double",
-            "formatString": "0",
-            "lineageTag": "6b578221-1cea-4938-ae72-b53392c84fed",
             "sourceColumn": "mean_pm25",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0"
           },
           {
             "name": "MAE_model",
             "dataType": "double",
-            "formatString": "0.0",
-            "lineageTag": "80f259c0-f7aa-4fa9-9dc3-c7ac54c7d84b",
             "sourceColumn": "MAE_model",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.0"
           },
           {
             "name": "RMSE_model",
             "dataType": "double",
-            "formatString": "0.0",
-            "lineageTag": "79559c80-4718-4eb4-96c2-63347afee546",
             "sourceColumn": "RMSE_model",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.0"
           },
           {
             "name": "MAE_persistence",
             "dataType": "double",
-            "formatString": "0.0",
-            "lineageTag": "159079c8-d55b-4f30-846b-aa0d2d4959f1",
             "sourceColumn": "MAE_persistence",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.0"
           },
           {
             "name": "RMSE_persistence",
             "dataType": "double",
-            "formatString": "0.0",
-            "lineageTag": "290fcc13-14dd-4312-80bb-56f218eb1a89",
             "sourceColumn": "RMSE_persistence",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.0"
           },
           {
             "name": "MAE_seasonal",
             "dataType": "double",
-            "formatString": "0.0",
-            "lineageTag": "434f2abd-af78-4a52-895f-c6e634a03970",
             "sourceColumn": "MAE_seasonal",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.0"
           },
           {
             "name": "RMSE_seasonal",
             "dataType": "double",
-            "lineageTag": "5749bd37-7e67-4980-b330-83df830887df",
             "sourceColumn": "RMSE_seasonal",
             "summarizeBy": "sum"
           },
           {
             "name": "skill_vs_persistence",
             "dataType": "double",
-            "formatString": "+0.0%;-0.0%;0.0%",
-            "lineageTag": "2cce9627-3b14-4e98-ab48-da355680d657",
             "sourceColumn": "skill_vs_persistence",
-            "summarizeBy": "sum"
-          }
-        ],
-        "lineageTag": "29d6e6d6-de59-4087-b298-b031b7cf1e6d",
-        "measures": [
-          {
-            "name": "Skill vs persistence",
-            "expression": "AVERAGE('Model accuracy'[skill_vs_persistence])",
-            "formatString": "+0.0%;-0.0%;0.0%",
-            "lineageTag": "094d44fe-ef35-4184-8e41-d514364cf726"
+            "summarizeBy": "sum",
+            "formatString": "+0.0%;-0.0%;0.0%"
           }
         ],
         "partitions": [
@@ -2423,6 +964,7 @@
             "name": "Model accuracy",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/evaluation_regression.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -2430,82 +972,81 @@
                 "    #\"Changed type\" = Table.TransformColumnTypes(Headers, {{\"season\", type text}, {\"horizon\", type text}, {\"city\", type text}, {\"unseen_city\", type text}, {\"hours\", Int64.Type}, {\"mean_pm25\", type number}, {\"MAE_model\", type number}, {\"RMSE_model\", type number}, {\"MAE_persistence\", type number}, {\"RMSE_persistence\", type number}, {\"MAE_seasonal\", type number}, {\"RMSE_seasonal\", type number}, {\"skill_vs_persistence\", type number}}, \"en-US\")",
                 "in",
                 "    #\"Changed type\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Hazard warnings",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
         ],
+        "measures": [
+          {
+            "name": "Skill vs persistence",
+            "expression": "AVERAGE('Model accuracy'[skill_vs_persistence])",
+            "formatString": "+0.0%;-0.0%;0.0%"
+          }
+        ]
+      },
+      {
+        "name": "Hazard warnings",
         "columns": [
           {
             "name": "season",
             "dataType": "string",
-            "lineageTag": "c6a21ab9-9fed-4980-84d7-27dc9b7e60e4",
             "sourceColumn": "season",
             "summarizeBy": "none"
           },
           {
             "name": "method",
             "dataType": "string",
-            "lineageTag": "1d6d34e0-ec28-49b1-ae89-d4ed303b8380",
             "sourceColumn": "method",
             "summarizeBy": "none"
           },
           {
             "name": "hazardous_hours",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "8ee385f1-a5aa-4f87-88c0-658ef37b7e2b",
             "sourceColumn": "hazardous_hours",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "hit_rate",
             "dataType": "double",
-            "formatString": "0.0%",
-            "lineageTag": "f648dc0a-46a1-4e3e-9aa3-cc5e616ef2c8",
             "sourceColumn": "hit_rate",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.0%"
           },
           {
             "name": "false_alarm_ratio",
             "dataType": "double",
-            "formatString": "0.0%",
-            "lineageTag": "c027100f-a9ea-4ad8-b00c-5b9d8b25ee71",
             "sourceColumn": "false_alarm_ratio",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.0%"
           },
           {
             "name": "false_alarm_rate",
             "dataType": "double",
-            "formatString": "0.0%",
-            "lineageTag": "0ea9c935-aa0f-48ac-91aa-25a797cb0531",
             "sourceColumn": "false_alarm_rate",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.0%"
           },
           {
             "name": "F1",
             "dataType": "double",
-            "formatString": "0.000",
-            "lineageTag": "6989cf7f-0304-43f5-83a7-a4a4a342f237",
             "sourceColumn": "F1",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.000"
           }
         ],
-        "lineageTag": "8a3de225-ca94-4da9-8213-6328c090caf4",
         "partitions": [
           {
             "name": "Hazard warnings",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/evaluation_classifier.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -2513,90 +1054,81 @@
                 "    #\"Changed type\" = Table.TransformColumnTypes(Headers, {{\"season\", type text}, {\"method\", type text}, {\"hazardous_hours\", Int64.Type}, {\"hit_rate\", type number}, {\"false_alarm_ratio\", type number}, {\"false_alarm_rate\", type number}, {\"F1\", type number}}, \"en-US\")",
                 "in",
                 "    #\"Changed type\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Fire ablation",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
-        ],
+        ]
+      },
+      {
+        "name": "Fire ablation",
         "columns": [
           {
             "name": "season",
             "dataType": "string",
-            "lineageTag": "54377963-fa98-4acd-ac30-eaf8a06716aa",
             "sourceColumn": "season",
             "summarizeBy": "none"
           },
           {
             "name": "subset",
             "dataType": "string",
-            "lineageTag": "0827436f-af80-4eef-8ca1-c61c96eaab20",
             "sourceColumn": "subset",
             "summarizeBy": "none"
           },
           {
             "name": "hours",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "93bc8e3e-6b21-4603-886b-34331d682ded",
             "sourceColumn": "hours",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "MAE_with_fires",
             "dataType": "double",
-            "formatString": "0.00",
-            "lineageTag": "dcac9d84-098a-4d23-a34d-82030b3738df",
             "sourceColumn": "MAE_with_fires",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.00"
           },
           {
             "name": "MAE_without_fires",
             "dataType": "double",
-            "formatString": "0.00",
-            "lineageTag": "f70d4435-d9ff-47c3-ba34-b597b0a60f2b",
             "sourceColumn": "MAE_without_fires",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.00"
           },
           {
             "name": "RMSE_with_fires",
             "dataType": "double",
-            "formatString": "0.00",
-            "lineageTag": "4da1b1c2-8b01-4e06-869e-02b9a484006c",
             "sourceColumn": "RMSE_with_fires",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.00"
           },
           {
             "name": "RMSE_without_fires",
             "dataType": "double",
-            "formatString": "0.00",
-            "lineageTag": "9370d4c9-f93c-4107-9519-ca9d0283f621",
             "sourceColumn": "RMSE_without_fires",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.00"
           },
           {
             "name": "MAE_change_from_fires",
             "dataType": "double",
-            "formatString": "+0.00;-0.00;0.00",
-            "lineageTag": "a181b647-aad9-4326-9b2c-f87235acd0be",
             "sourceColumn": "MAE_change_from_fires",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "+0.00;-0.00;0.00"
           }
         ],
-        "lineageTag": "b878d16e-0b46-4766-acc1-f7c4a1baa40c",
         "partitions": [
           {
             "name": "Fire ablation",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/ablation_fire_features.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -2604,50 +1136,46 @@
                 "    #\"Changed type\" = Table.TransformColumnTypes(Headers, {{\"season\", type text}, {\"subset\", type text}, {\"hours\", Int64.Type}, {\"MAE_with_fires\", type number}, {\"MAE_without_fires\", type number}, {\"RMSE_with_fires\", type number}, {\"RMSE_without_fires\", type number}, {\"MAE_change_from_fires\", type number}}, \"en-US\")",
                 "in",
                 "    #\"Changed type\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "SHAP shares",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
-        ],
+        ]
+      },
+      {
+        "name": "SHAP shares",
         "columns": [
           {
             "name": "driver_group",
             "dataType": "string",
-            "lineageTag": "f1220977-4d02-4ec2-baa8-54dabdd425ed",
             "sourceColumn": "driver_group",
             "summarizeBy": "none"
           },
           {
             "name": "share_of",
             "dataType": "string",
-            "lineageTag": "1257f0fc-e5fb-4b1d-a3b6-32e933b02460",
             "sourceColumn": "share_of",
             "summarizeBy": "none"
           },
           {
             "name": "percent",
             "dataType": "double",
-            "formatString": "0.0",
-            "lineageTag": "d799e873-a8a7-4ac6-b2b7-bf46f1db456b",
             "sourceColumn": "percent",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.0"
           }
         ],
-        "lineageTag": "cd6ddf3d-5782-4a85-928f-b6d45ef6cab0",
         "partitions": [
           {
             "name": "SHAP shares",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/shap_group_shares.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -2655,66 +1183,60 @@
                 "    #\"Changed type\" = Table.TransformColumnTypes(Headers, {{\"driver_group\", type text}, {\"share_of\", type text}, {\"percent\", type number}}, \"en-US\")",
                 "in",
                 "    #\"Changed type\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Data received",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
-        ],
+        ]
+      },
+      {
+        "name": "Data received",
         "columns": [
           {
             "name": "source",
             "dataType": "string",
-            "lineageTag": "8008bb3f-0758-4e1a-93cd-71fe34621842",
             "sourceColumn": "source",
             "summarizeBy": "none"
           },
           {
             "name": "received",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "4b708b24-48ff-41cb-b38d-603f6a9989c6",
             "sourceColumn": "received",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "after_cleaning",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "f7c3fa09-246b-4752-a3d1-4d45d3397cfb",
             "sourceColumn": "after_cleaning",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "summary",
             "dataType": "string",
-            "lineageTag": "c2f52f56-2bb4-4443-b7b0-3793fd04e866",
             "sourceColumn": "summary",
             "summarizeBy": "none"
           },
           {
             "name": "share_kept",
             "dataType": "double",
-            "formatString": "0.0",
-            "lineageTag": "f4fbfd40-6792-4806-a5e6-4cb90e3e35e3",
             "sourceColumn": "share_kept",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.0"
           }
         ],
-        "lineageTag": "958aa44c-d7c7-4252-9c0b-c6178dfaf199",
         "partitions": [
           {
             "name": "Data received",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/dq_totals.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -2722,87 +1244,78 @@
                 "    #\"Changed type\" = Table.TransformColumnTypes(Headers, {{\"source\", type text}, {\"received\", Int64.Type}, {\"after_cleaning\", Int64.Type}, {\"summary\", type text}, {\"share_kept\", type number}}, \"en-US\")",
                 "in",
                 "    #\"Changed type\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Cleaning steps",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
-        ],
+        ]
+      },
+      {
+        "name": "Cleaning steps",
         "columns": [
           {
             "name": "order",
             "dataType": "int64",
-            "lineageTag": "b7ef2f0e-c318-4f0b-acc9-23e2d82492a6",
             "sourceColumn": "order",
             "summarizeBy": "none"
           },
           {
             "name": "step",
             "dataType": "int64",
-            "lineageTag": "2483c20b-2df9-493a-9864-79ec8120620a",
             "sourceColumn": "step",
             "summarizeBy": "none"
           },
           {
             "name": "source",
             "dataType": "string",
-            "lineageTag": "4bb33ece-2019-4ee6-a52f-77b11ae40d68",
             "sourceColumn": "source",
             "summarizeBy": "none"
           },
           {
             "name": "action",
             "dataType": "string",
-            "lineageTag": "2b455f9e-e8e5-4cfb-9ae8-0f671457a2ae",
             "sourceColumn": "action",
             "summarizeBy": "none"
           },
           {
             "name": "rows_before",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "25f08561-370b-4213-8c92-5d8761344e94",
             "sourceColumn": "rows_before",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "rows_after",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "de926047-91c0-4609-adce-4eed1c4e784d",
             "sourceColumn": "rows_after",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "removed",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "661d14fb-9016-4bf2-8ab5-b1b66b396ae0",
             "sourceColumn": "removed",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "note",
             "dataType": "string",
-            "lineageTag": "4e2bed34-8e57-4e52-93bc-eb5ba355a85b",
             "sourceColumn": "note",
             "summarizeBy": "none"
           }
         ],
-        "lineageTag": "46dbe796-f232-4c0e-bb16-58f0050ad76a",
         "partitions": [
           {
             "name": "Cleaning steps",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/dq_cleaning_steps.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -2811,75 +1324,68 @@
                 "    #\"Removed empty rows\" = Table.SelectRows(#\"Changed type\", each [action] <> null and [action] <> \"\")",
                 "in",
                 "    #\"Removed empty rows\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Sensors",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
-        ],
+        ]
+      },
+      {
+        "name": "Sensors",
         "columns": [
           {
             "name": "provider",
             "dataType": "string",
-            "lineageTag": "79caad1d-35fd-4efe-b040-574fc457168f",
             "sourceColumn": "provider",
             "summarizeBy": "none"
           },
           {
             "name": "sensors_received",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "ff757976-7b53-4472-80fd-c02108ff2b4b",
             "sourceColumn": "sensors_received",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "sensors_kept",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "29ec0a7f-fea9-4a6d-83d9-9ba2db6db349",
             "sourceColumn": "sensors_kept",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "sensors_rejected",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "25ab4a62-d9d8-4633-ba87-562e847a029d",
             "sourceColumn": "sensors_rejected",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "hours_received",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "0c54acde-0e3b-470f-af55-a36e308270a8",
             "sourceColumn": "hours_received",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "hours_kept",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "1ca9b2f7-c1da-45e2-9005-c17161971d95",
             "sourceColumn": "hours_kept",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           }
         ],
-        "lineageTag": "d4c021f3-6192-4144-b1b1-4775e456890e",
         "partitions": [
           {
             "name": "Sensors",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/dq_sensors.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -2887,43 +1393,40 @@
                 "    #\"Changed type\" = Table.TransformColumnTypes(Headers, {{\"provider\", type text}, {\"sensors_received\", Int64.Type}, {\"sensors_kept\", Int64.Type}, {\"sensors_rejected\", Int64.Type}, {\"hours_received\", Int64.Type}, {\"hours_kept\", Int64.Type}}, \"en-US\")",
                 "in",
                 "    #\"Changed type\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Raw records",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
-        ],
+        ]
+      },
+      {
+        "name": "Raw records",
         "columns": [
           {
             "name": "source",
             "dataType": "string",
-            "lineageTag": "526ef4d6-cd13-4a3f-8a57-eba2be0217ee",
             "sourceColumn": "source",
             "summarizeBy": "none"
           },
           {
             "name": "raw_records",
             "dataType": "int64",
-            "formatString": "#,0",
-            "lineageTag": "4c201237-e229-4323-b0d1-b0bdb2284443",
             "sourceColumn": "raw_records",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           }
         ],
-        "lineageTag": "de38ec79-b26e-405d-af57-87a0570b1bab",
         "partitions": [
           {
             "name": "Raw records",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/dq_raw_records.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -2931,93 +1434,83 @@
                 "    #\"Changed type\" = Table.TransformColumnTypes(Headers, {{\"source\", type text}, {\"raw_records\", Int64.Type}}, \"en-US\")",
                 "in",
                 "    #\"Changed type\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Sensor map",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
-        ],
+        ]
+      },
+      {
+        "name": "Sensor map",
         "columns": [
           {
             "name": "city",
             "dataType": "string",
-            "lineageTag": "62d08e60-821c-41af-977c-ce2fb91c6c6a",
             "sourceColumn": "city",
             "summarizeBy": "none"
           },
           {
             "name": "provider",
             "dataType": "string",
-            "lineageTag": "79857b18-bd93-496c-9841-9a96097b33c8",
             "sourceColumn": "provider",
             "summarizeBy": "none"
           },
           {
             "name": "type",
             "dataType": "string",
-            "lineageTag": "c0088f08-72a0-4e0a-9832-90f7532b86d3",
             "sourceColumn": "type",
             "summarizeBy": "none"
           },
           {
             "name": "location",
             "dataType": "string",
-            "lineageTag": "bd66d2c1-7841-404f-b6f0-05edf36f37d8",
             "sourceColumn": "location",
             "summarizeBy": "none"
           },
           {
             "name": "lat",
-            "dataCategory": "Latitude",
             "dataType": "double",
-            "lineageTag": "ec5c2895-39d6-46c6-913b-736c965e5468",
             "sourceColumn": "lat",
-            "summarizeBy": "none"
+            "summarizeBy": "none",
+            "dataCategory": "Latitude"
           },
           {
             "name": "lon",
-            "dataCategory": "Longitude",
             "dataType": "double",
-            "lineageTag": "0718af3e-42fc-450c-a3bc-50715cf70869",
             "sourceColumn": "lon",
-            "summarizeBy": "none"
+            "summarizeBy": "none",
+            "dataCategory": "Longitude"
           },
           {
             "name": "first_utc",
             "dataType": "string",
-            "lineageTag": "596ac1fb-47c8-432c-a899-7640c589e09f",
             "sourceColumn": "first_utc",
             "summarizeBy": "none"
           },
           {
             "name": "last_utc",
             "dataType": "string",
-            "lineageTag": "6304e4e6-8aa5-4da3-b966-40058cf3c88b",
             "sourceColumn": "last_utc",
             "summarizeBy": "none"
           },
           {
             "name": "days_in_period",
             "dataType": "int64",
-            "lineageTag": "8ec05c21-1e37-4abf-8318-69cd2a867a2b",
             "sourceColumn": "days_in_period",
             "summarizeBy": "sum"
           }
         ],
-        "lineageTag": "aa5468e4-c566-4f76-bfd2-eca9f5c7772c",
         "partitions": [
           {
             "name": "Sensor map",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/dq_sensor_map.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -3027,92 +1520,74 @@
                 "    #\"Removed duplicate sensors\" = Table.Distinct(#\"Removed sensors without coordinates\", {\"provider\", \"location\", \"lat\", \"lon\"})",
                 "in",
                 "    #\"Removed duplicate sensors\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Live status",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
-        ],
+        ]
+      },
+      {
+        "name": "Live status",
         "columns": [
           {
             "name": "city",
             "dataType": "string",
-            "lineageTag": "fb78bea9-26a0-4249-a99c-8ffc74740f5e",
             "sourceColumn": "city",
             "summarizeBy": "none"
           },
           {
             "name": "sensors_reporting",
             "dataType": "int64",
-            "lineageTag": "fa152cf3-c72d-4ef4-af19-b07686b79078",
             "sourceColumn": "sensors_reporting",
             "summarizeBy": "sum"
           },
           {
             "name": "sensor_hours_received",
             "dataType": "int64",
-            "lineageTag": "16d70acd-444b-48d4-935d-dc69b99d13b3",
             "sourceColumn": "sensor_hours_received",
             "summarizeBy": "sum"
           },
           {
             "name": "sensor_hours_kept",
             "dataType": "int64",
-            "lineageTag": "ba911d02-557b-4c61-8134-f50d77cf3a52",
             "sourceColumn": "sensor_hours_kept",
             "summarizeBy": "sum"
           },
           {
             "name": "hours_with_pm25_last_24h",
             "dataType": "int64",
-            "lineageTag": "1f809c23-143f-4f09-8714-904ef179ee7e",
             "sourceColumn": "hours_with_pm25_last_24h",
             "summarizeBy": "sum"
           },
           {
             "name": "result",
             "dataType": "string",
-            "lineageTag": "a842af77-6faa-4619-8de7-fb04b246946a",
             "sourceColumn": "result",
             "summarizeBy": "none"
           },
           {
             "name": "run_pkt",
             "dataType": "dateTime",
-            "formatString": "d mmm yyyy HH:mm",
-            "lineageTag": "f575457e-0086-413f-a2d7-e7609bece3b2",
             "sourceColumn": "run_pkt",
-            "summarizeBy": "none"
+            "summarizeBy": "none",
+            "formatString": "d mmm yyyy HH:mm"
           },
           {
             "name": "fire_data",
             "dataType": "string",
-            "lineageTag": "f9d81ace-ceb5-4e4c-9a32-ed24ed9c5aa0",
             "sourceColumn": "fire_data",
             "summarizeBy": "none"
           },
           {
             "name": "fire_detections",
             "dataType": "int64",
-            "lineageTag": "5472c67b-6525-4aae-b49d-25f62d3cdd22",
             "sourceColumn": "fire_detections",
             "summarizeBy": "sum"
-          }
-        ],
-        "lineageTag": "c4c64d99-ab27-42f5-a2a0-15340861615b",
-        "measures": [
-          {
-            "name": "Live status text",
-            "expression": "\"Latest live snapshot: run \" & FORMAT(MAX('Live status'[run_pkt]), \"d mmm yyyy, HH:mm\") & \" PKT · \" & FORMAT(SUM('Live status'[sensors_reporting]), \"0\") & \" sensors across 5 cities · \" & MAX('Live status'[fire_data]) & \". Refresh this report to load the newest snapshot from GitHub.\"",
-            "lineageTag": "85eb9686-744f-4534-bd51-dbf6907e42ed"
           }
         ],
         "partitions": [
@@ -3120,6 +1595,7 @@
             "name": "Live status",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"powerbi/data/live_status.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
@@ -3127,171 +1603,148 @@
                 "    #\"Changed type\" = Table.TransformColumnTypes(Headers, {{\"city\", type text}, {\"sensors_reporting\", Int64.Type}, {\"sensor_hours_received\", Int64.Type}, {\"sensor_hours_kept\", Int64.Type}, {\"hours_with_pm25_last_24h\", Int64.Type}, {\"result\", type text}, {\"run_pkt\", type datetime}, {\"fire_data\", type text}, {\"fire_detections\", Int64.Type}}, \"en-US\")",
                 "in",
                 "    #\"Changed type\""
-              ],
-              "type": "m"
+              ]
             }
           }
-        ]
-      },
-      {
-        "name": "Cleaned hourly",
+        ],
         "annotations": [
           {
             "name": "PBI_ResultType",
             "value": "Table"
           }
         ],
+        "measures": [
+          {
+            "name": "Live status text",
+            "expression": "\"Latest live snapshot: run \" & FORMAT(MAX('Live status'[run_pkt]), \"d mmm yyyy, HH:mm\") & \" PKT · \" & FORMAT(SUM('Live status'[sensors_reporting]), \"0\") & \" sensors across 5 cities · \" & MAX('Live status'[fire_data]) & \". Refresh this report to load the newest snapshot from GitHub.\""
+          }
+        ]
+      },
+      {
+        "name": "Cleaned hourly",
         "columns": [
           {
             "name": "city",
             "dataType": "string",
-            "lineageTag": "c93c57f5-7e69-4261-ad18-03e0ae181815",
             "sourceColumn": "city",
             "summarizeBy": "none"
           },
           {
             "name": "time_pkt",
             "dataType": "dateTime",
-            "formatString": "d mmm yyyy HH:mm",
-            "lineageTag": "0438e18b-2941-4be2-93b8-be568e1f0b13",
             "sourceColumn": "time_pkt",
-            "summarizeBy": "none"
+            "summarizeBy": "none",
+            "formatString": "d mmm yyyy HH:mm"
           },
           {
             "name": "pm25",
             "dataType": "double",
-            "formatString": "0",
-            "lineageTag": "9c3a081d-5761-45f2-bf8a-afc5dbe8d3a5",
             "sourceColumn": "pm25",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0"
           },
           {
             "name": "pm25_source",
             "dataType": "string",
-            "lineageTag": "52ed0704-e1af-4aea-90c6-6a1044d859b7",
             "sourceColumn": "pm25_source",
             "summarizeBy": "none"
           },
           {
             "name": "pm25_interpolated",
             "dataType": "string",
-            "lineageTag": "5e930fa6-b159-4299-9a92-666076cf2e42",
             "sourceColumn": "pm25_interpolated",
             "summarizeBy": "none"
           },
           {
             "name": "long_gap",
             "dataType": "string",
-            "lineageTag": "4d02f253-7297-4162-b77f-e6bbe7a634d0",
             "sourceColumn": "long_gap",
             "summarizeBy": "none"
           },
           {
             "name": "pm10",
             "dataType": "double",
-            "formatString": "0",
-            "lineageTag": "163244b9-80a4-455c-9c02-ee79ddd299ef",
             "sourceColumn": "pm10",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0"
           },
           {
             "name": "temperature_2m",
             "dataType": "double",
-            "formatString": "0.0",
-            "lineageTag": "51ef7a7a-3534-4419-89fd-78ca593be143",
             "sourceColumn": "temperature_2m",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.0"
           },
           {
             "name": "relative_humidity_2m",
             "dataType": "double",
-            "formatString": "0",
-            "lineageTag": "b71e9c20-59a1-43a8-9a71-8b9ddf58b26e",
             "sourceColumn": "relative_humidity_2m",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0"
           },
           {
             "name": "wind_speed_10m",
             "dataType": "double",
-            "formatString": "0.0",
-            "lineageTag": "f897fb24-8cd0-4a91-8ecc-d1502b3b6b1e",
             "sourceColumn": "wind_speed_10m",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "0.0"
           },
           {
             "name": "wind_direction_10m",
             "dataType": "double",
-            "lineageTag": "2e90f75a-d575-43ff-b9fe-02bb723f5bfb",
             "sourceColumn": "wind_direction_10m",
             "summarizeBy": "sum"
           },
           {
             "name": "boundary_layer_height",
             "dataType": "double",
-            "formatString": "#,0",
-            "lineageTag": "e63aec0e-04c8-4d61-9f3d-01b232db3b74",
             "sourceColumn": "boundary_layer_height",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "blh_imputed",
             "dataType": "string",
-            "lineageTag": "240e4971-c9bf-423b-a735-1f835fbac10a",
             "sourceColumn": "blh_imputed",
             "summarizeBy": "none"
           },
           {
             "name": "precipitation",
             "dataType": "double",
-            "lineageTag": "5ff09726-496c-4727-825e-88b446a3008d",
             "sourceColumn": "precipitation",
             "summarizeBy": "sum"
           },
           {
             "name": "fires_300km",
             "dataType": "double",
-            "formatString": "#,0",
-            "lineageTag": "820395bc-7333-41a3-8478-fea6016d8c89",
             "sourceColumn": "fires_300km",
-            "summarizeBy": "sum"
+            "summarizeBy": "sum",
+            "formatString": "#,0"
           },
           {
             "name": "is_test_season",
             "dataType": "string",
-            "lineageTag": "3c434010-5135-4565-a7cb-e88d78ff3fc9",
             "sourceColumn": "is_test_season",
             "summarizeBy": "none"
           },
           {
             "name": "extreme_event",
             "dataType": "string",
-            "lineageTag": "66437060-a70e-4409-b404-8430cd4547ab",
             "sourceColumn": "extreme_event",
             "summarizeBy": "none"
           },
           {
             "name": "fireworks_night",
             "dataType": "string",
-            "lineageTag": "92c63f23-4504-4555-93d7-7f718a45b8c5",
             "sourceColumn": "fireworks_night",
             "summarizeBy": "none"
           },
           {
             "name": "date",
             "dataType": "dateTime",
-            "formatString": "d mmm yyyy",
-            "lineageTag": "38ffafed-fddc-4a36-a3da-68f1490df1f3",
             "sourceColumn": "date",
-            "summarizeBy": "none"
-          }
-        ],
-        "lineageTag": "94f6bf19-2836-40a8-acf8-28336fa44bf3",
-        "measures": [
-          {
-            "name": "Average PM2.5",
-            "expression": "AVERAGE('Cleaned hourly'[pm25])",
-            "formatString": "0",
-            "lineageTag": "72f29f3c-51a0-40e4-a629-588abb9cb9c1"
+            "summarizeBy": "none",
+            "formatString": "d mmm yyyy"
           }
         ],
         "partitions": [
@@ -3299,6 +1752,7 @@
             "name": "Cleaned hourly",
             "mode": "import",
             "source": {
+              "type": "m",
               "expression": [
                 "let",
                 "    lahore = Table.SelectColumns(Table.PromoteHeaders(Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/FarhanRajputFelix/saans/main/\", [RelativePath = \"data/processed/csv/master_hourly_lahore.csv\"]), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]), [PromoteAllScalars = true]), {\"city\", \"time_pkt\", \"pm25\", \"pm25_source\", \"pm25_interpolated\", \"long_gap\", \"pm10\", \"temperature_2m\", \"relative_humidity_2m\", \"wind_speed_10m\", \"wind_direction_10m\", \"boundary_layer_height\", \"blh_imputed\", \"precipitation\", \"fires_300km\", \"is_test_season\", \"extreme_event\", \"fireworks_night\"}),",
@@ -3317,9 +1771,21 @@
                 "    #\"Added date\" = Table.AddColumn(#\"Flags as Yes/No\", \"date\", each DateTime.Date([time_pkt]), type date)",
                 "in",
                 "    #\"Added date\""
-              ],
-              "type": "m"
+              ]
             }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Average PM2.5",
+            "expression": "AVERAGE('Cleaned hourly'[pm25])",
+            "formatString": "0"
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
           }
         ]
       },
@@ -3329,30 +1795,20 @@
           {
             "name": "Fire reduction",
             "dataType": "int64",
+            "sourceColumn": "[Value]",
+            "type": "calculatedTableColumn",
+            "isNameInferred": false,
+            "formatString": "0\\%",
+            "summarizeBy": "none",
             "extendedProperties": [
               {
-                "name": "ParameterMetadata",
                 "type": "json",
+                "name": "ParameterMetadata",
                 "value": {
                   "version": 0
                 }
               }
-            ],
-            "formatString": "0\\%",
-            "isNameInferred": false,
-            "lineageTag": "03669f6a-6ce2-4867-b6e4-2b3241d5a111",
-            "sourceColumn": "[Value]",
-            "summarizeBy": "none",
-            "type": "calculatedTableColumn"
-          }
-        ],
-        "lineageTag": "48b4a1cb-e42c-4900-9272-467ee072639c",
-        "measures": [
-          {
-            "name": "Fire reduction value",
-            "expression": "SELECTEDVALUE('Fire reduction'[Fire reduction], 0)",
-            "formatString": "0",
-            "lineageTag": "ab7a2b5d-c304-4d23-8a27-cf9f72f06f97"
+            ]
           }
         ],
         "partitions": [
@@ -3360,11 +1816,72 @@
             "name": "Fire reduction",
             "mode": "import",
             "source": {
-              "expression": "GENERATESERIES(0, 100, 10)",
-              "type": "calculated"
+              "type": "calculated",
+              "expression": "GENERATESERIES(0, 100, 10)"
             }
           }
+        ],
+        "measures": [
+          {
+            "name": "Fire reduction value",
+            "expression": "SELECTEDVALUE('Fire reduction'[Fire reduction], 0)",
+            "formatString": "0"
+          }
         ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "d00cc061-97c7-5ebb-b03b-140d10152896",
+        "fromTable": "Forecasts",
+        "fromColumn": "issue_key",
+        "toTable": "Issues",
+        "toColumn": "issue_key"
+      },
+      {
+        "name": "ddf58937-95d8-5daa-8e6f-1771dd14aefd",
+        "fromTable": "Forecasts",
+        "fromColumn": "city",
+        "toTable": "Cities",
+        "toColumn": "city_key"
+      },
+      {
+        "name": "9cbea141-22dc-59b3-803a-52f0a726f301",
+        "fromTable": "Drivers",
+        "fromColumn": "forecast_id",
+        "toTable": "Forecasts",
+        "toColumn": "forecast_id"
+      },
+      {
+        "name": "6522162f-6f74-5fcc-8685-47fe49dd5d46",
+        "fromTable": "WhatIf",
+        "fromColumn": "forecast_id",
+        "toTable": "Forecasts",
+        "toColumn": "forecast_id"
+      },
+      {
+        "name": "63e118b1-89eb-53ea-8667-3531008d236b",
+        "fromTable": "Chart",
+        "fromColumn": "forecast_id",
+        "toTable": "Forecasts",
+        "toColumn": "forecast_id"
+      },
+      {
+        "name": "26deb8ae-9659-56ec-a01e-928198ffd2fc",
+        "fromTable": "MapPoints",
+        "fromColumn": "issue_key",
+        "toTable": "Issues",
+        "toColumn": "issue_key"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Forecasts\", \"Issues\", \"Cities\", \"Drivers\", \"WhatIf\", \"Chart\", \"MapPoints\", \"Categories\", \"Model accuracy\", \"Hazard warnings\", \"Fire ablation\", \"SHAP shares\", \"Data received\", \"Cleaning steps\", \"Sensors\", \"Raw records\", \"Sensor map\", \"Live status\", \"Cleaned hourly\"]"
       }
     ]
   }

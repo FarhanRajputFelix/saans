@@ -678,7 +678,7 @@ def build_report():
     # ---------------------------------------------------------------- 6. How it works
     p = Page("How it works", height=900)
     title_block(p, "Smog Attribution And Nowcasting System. Data Science course project, SZABIST University Karachi. "
-                   "Farhan Bashir (2312407), submitted to Sir Ahsan Nisar.")
+                   "By Farhan Bashir (2312407), Zubair Khan (2312267) and Syed Muhammad Asghar; submitted to Sir Ahsan Nisar.")
     h = {"fontSize": "13pt", "fontWeight": "bold", "color": "#8fb8f0"}
     b = {"fontSize": "10.5pt", "color": INK}
     blocks = [
