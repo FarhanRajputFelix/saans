@@ -277,7 +277,7 @@ if __name__ == "__main__":  # python -m saans.live  -> one live run, saved as th
     from saans import advisory
     res = forecast()
     print(res["status"]["run_utc"], {c: v.get("result") for c, v in res["status"]["cities"].items()},
-          "| fires fresh:", res["status"]["fires"]["fresh"])
+          "| fires fresh:", res["status"]["fires"]["fresh"], res["status"]["fires"].get("errors") or "")
     if res["forecasts"].empty:
         sys.exit("No forecast issued; the existing snapshot is kept.")
     use_llm = bool(os.getenv("GEMINI_API_KEY") or os.getenv("GROQ_API_KEY"))

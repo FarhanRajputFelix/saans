@@ -43,5 +43,5 @@ CITIES = {c.slug: c for c in [
 ]}
 
 # ---------- API keys (see .env.example) ----------
-OPENAQ_API_KEY = os.getenv("OPENAQ_API_KEY", "")
-FIRMS_MAP_KEY = os.getenv("FIRMS_MAP_KEY", "")
+OPENAQ_API_KEY = os.getenv("OPENAQ_API_KEY", "").strip()  # strip: a key pasted with a space or line break fails silently
+FIRMS_MAP_KEY = os.getenv("FIRMS_MAP_KEY", "").strip()

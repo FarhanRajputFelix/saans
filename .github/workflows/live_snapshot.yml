@@ -36,6 +36,15 @@ jobs:
       - name: Install
         if: steps.keys.outputs.ok == 'true'
         run: pip install -r app/requirements.txt
+      - name: Check that each data service answers GitHub's servers
+        if: steps.keys.outputs.ok == 'true'
+        continue-on-error: true
+        run: |
+          OQ=$(printf '%s' "$OPENAQ_API_KEY" | tr -d '[:space:]'); FK=$(printf '%s' "$FIRMS_MAP_KEY" | tr -d '[:space:]')
+          echo "Key lengths: OpenAQ ${#OPENAQ_API_KEY} (${#OQ} without spaces, expected 64), FIRMS ${#FIRMS_MAP_KEY} (${#FK} without spaces, expected 32)"
+          echo "OpenAQ: HTTP $(curl -s -o /dev/null -w '%{http_code}' --max-time 60 -H "X-API-Key: $OQ" 'https://api.openaq.org/v3/locations?coordinates=31.5497,74.3436&radius=25000&limit=1' || echo 'no connection')"
+          echo "NASA FIRMS: $(curl -s --max-time 60 "https://firms.modaps.eosdis.nasa.gov/api/area/csv/$FK/VIIRS_SNPP_NRT/70,28,76,33/1" | head -c 60 || echo 'no connection')"
+          echo "Open-Meteo: HTTP $(curl -s -o /dev/null -w '%{http_code}' --max-time 60 'https://api.open-meteo.com/v1/forecast?latitude=31.55&longitude=74.34&hourly=temperature_2m' || echo 'no connection')"
       - name: Run the live forecast and save the snapshot
         if: steps.keys.outputs.ok == 'true'
         run: python -m saans.live
