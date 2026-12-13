@@ -1,45 +1,45 @@
 {
- "run_utc": "2026-12-13 19:00:00+00:00",
+ "run_utc": "2026-12-13 20:00:00+00:00",
  "cities": {
   "lahore": {
    "sensors_reporting": 10,
-   "sensor_hours_received": 921,
-   "sensor_hours_kept": 921,
+   "sensor_hours_received": 913,
+   "sensor_hours_kept": 913,
    "hours_with_pm25_last_24h": 22,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-13 19:00:00+00:00"
+   "issued_at_utc": "2026-12-13 20:00:00+00:00"
   },
   "faisalabad": {
    "sensors_reporting": 2,
-   "sensor_hours_received": 176,
-   "sensor_hours_kept": 176,
+   "sensor_hours_received": 177,
+   "sensor_hours_kept": 177,
    "hours_with_pm25_last_24h": 22,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-13 19:00:00+00:00"
+   "issued_at_utc": "2026-12-13 20:00:00+00:00"
   },
   "multan": {
    "sensors_reporting": 3,
    "sensor_hours_received": 90,
    "sensor_hours_kept": 90,
-   "hours_with_pm25_last_24h": 22,
+   "hours_with_pm25_last_24h": 21,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-13 19:00:00+00:00"
+   "issued_at_utc": "2026-12-13 20:00:00+00:00"
   },
   "islamabad": {
    "sensors_reporting": 8,
-   "sensor_hours_received": 670,
-   "sensor_hours_kept": 670,
+   "sensor_hours_received": 665,
+   "sensor_hours_kept": 665,
    "hours_with_pm25_last_24h": 22,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-13 19:00:00+00:00"
+   "issued_at_utc": "2026-12-13 20:00:00+00:00"
   },
   "karachi": {
    "sensors_reporting": 10,
-   "sensor_hours_received": 918,
-   "sensor_hours_kept": 918,
+   "sensor_hours_received": 917,
+   "sensor_hours_kept": 917,
    "hours_with_pm25_last_24h": 22,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-13 19:00:00+00:00"
+   "issued_at_utc": "2026-12-13 20:00:00+00:00"
   }
  },
  "fires": {
