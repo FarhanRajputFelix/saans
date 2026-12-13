@@ -1,45 +1,45 @@
 {
- "run_utc": "2026-11-14 01:00:00+00:00",
+ "run_utc": "2026-12-13 19:00:00+00:00",
  "cities": {
   "lahore": {
    "sensors_reporting": 10,
-   "sensor_hours_received": 952,
-   "sensor_hours_kept": 952,
-   "hours_with_pm25_last_24h": 23,
+   "sensor_hours_received": 921,
+   "sensor_hours_kept": 921,
+   "hours_with_pm25_last_24h": 22,
    "result": "forecast issued",
-   "issued_at_utc": "2026-11-14 01:00:00+00:00"
+   "issued_at_utc": "2026-12-13 19:00:00+00:00"
   },
   "faisalabad": {
-   "sensors_reporting": 8,
-   "sensor_hours_received": 509,
-   "sensor_hours_kept": 505,
-   "hours_with_pm25_last_24h": 23,
+   "sensors_reporting": 2,
+   "sensor_hours_received": 176,
+   "sensor_hours_kept": 176,
+   "hours_with_pm25_last_24h": 22,
    "result": "forecast issued",
-   "issued_at_utc": "2026-11-14 01:00:00+00:00"
+   "issued_at_utc": "2026-12-13 19:00:00+00:00"
   },
   "multan": {
-   "sensors_reporting": 10,
-   "sensor_hours_received": 703,
-   "sensor_hours_kept": 703,
-   "hours_with_pm25_last_24h": 23,
+   "sensors_reporting": 3,
+   "sensor_hours_received": 90,
+   "sensor_hours_kept": 90,
+   "hours_with_pm25_last_24h": 22,
    "result": "forecast issued",
-   "issued_at_utc": "2026-11-14 01:00:00+00:00"
+   "issued_at_utc": "2026-12-13 19:00:00+00:00"
   },
   "islamabad": {
-   "sensors_reporting": 10,
-   "sensor_hours_received": 792,
-   "sensor_hours_kept": 792,
-   "hours_with_pm25_last_24h": 23,
+   "sensors_reporting": 8,
+   "sensor_hours_received": 670,
+   "sensor_hours_kept": 670,
+   "hours_with_pm25_last_24h": 22,
    "result": "forecast issued",
-   "issued_at_utc": "2026-11-14 01:00:00+00:00"
+   "issued_at_utc": "2026-12-13 19:00:00+00:00"
   },
   "karachi": {
    "sensors_reporting": 10,
-   "sensor_hours_received": 806,
-   "sensor_hours_kept": 805,
-   "hours_with_pm25_last_24h": 23,
+   "sensor_hours_received": 918,
+   "sensor_hours_kept": 918,
+   "hours_with_pm25_last_24h": 22,
    "result": "forecast issued",
-   "issued_at_utc": "2026-11-14 01:00:00+00:00"
+   "issued_at_utc": "2026-12-13 19:00:00+00:00"
   }
  },
  "fires": {
@@ -49,7 +49,7 @@
    "MODIS_NRT"
   ],
   "errors": [],
-  "detections_raw": 1301,
-  "detections": 1214
+  "detections_raw": 75,
+  "detections": 72
  }
 }
