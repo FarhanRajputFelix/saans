@@ -2,8 +2,9 @@
 
 Guardrails (proposal, "LLM Integration"):
 1. the LLM never predicts; it only rewords the numbers it is given;
-2. every number in its answer must be one we supplied, or the answer is discarded;
-3. a rule-based bilingual template is used whenever the LLM is unavailable or fails the check;
+2. every number in its answer must be one we supplied, and the Urdu lines must be in Urdu script
+   (a live run once slipped a Hindi word in Devanagari into the Urdu), or the answer is discarded;
+3. a rule-based bilingual template is used whenever the LLM is unavailable or fails a check;
 4. answers are cached (saans/llm.py), once per city per day.
 """
 import json
@@ -64,6 +65,16 @@ def numbers_ok(text: str, fx: dict) -> bool:
     return all(n in allowed for n in re.findall(r"\d+(?:\.\d+)?", text.translate(URDU_DIGITS)))
 
 
+INDIC = re.compile(r"[ऀ-෿]")    # Devanagari (Hindi) and the other Indic scripts
+ARABIC = re.compile(r"[؀-ۿ]")   # Urdu letters
+
+
+def script_ok(out: dict) -> bool:
+    """The Urdu lines must be Urdu script with no Hindi words; the English lines must not mix in Urdu or Hindi."""
+    return (bool(ARABIC.search(out["ur"])) and not INDIC.search(out["ur"])
+            and not INDIC.search(out["en"]) and not ARABIC.search(out["en"]))
+
+
 def template(city: str, fx: dict) -> dict:
     level = fx["category"]
     groups = list(dict.fromkeys(fx["groups"]))[:2] or ["Recent pollution"]
@@ -77,13 +88,13 @@ def template(city: str, fx: dict) -> dict:
 
 
 def write(city: str, date: str, forecast: float, hazard_prob: float, top_drivers: str, use_llm: bool = True) -> dict:
-    """LLM advisory if it passes the number check, otherwise the template."""
+    """LLM advisory if it passes the number and script checks, otherwise the template."""
     fx = facts(city, date, forecast, hazard_prob, top_drivers)
     if use_llm:
         try:
             answer, provider = llm.ask(PROMPT.format(**fx), temperature=0.4, as_json=True)
             out = llm.parse_json(answer)
-            if numbers_ok(out["en"], fx) and numbers_ok(out["ur"], fx):
+            if numbers_ok(out["en"], fx) and numbers_ok(out["ur"], fx) and script_ok(out):
                 return {"en": out["en"], "ur": out["ur"], "source": provider}
         except Exception:
             pass

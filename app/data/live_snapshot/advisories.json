@@ -10,9 +10,9 @@
   "source": "gemini:gemini-3.5-flash-lite"
  },
  "multan|2026-12-14": {
-  "en": "The forecast 24-hour mean PM2.5 is 175 micrograms per cubic metre, making the US EPA AQI 250 which is Very Unhealthy, with a 14% chance that the next 24 hours are hazardous (AQI above 300).\nThis is driven by the average pm2.5 over the last 24 hours, the time of year, and air pressure.\nEveryone should avoid outdoor exertion, and children, the elderly, and people with asthma must stay indoors and keep their medicines ready.",
-  "ur": "اگلے 24 گھنٹوں کے لیے PM2.5 کی اوسط پیش گوئی 175 माइक्रोग्राम فی مکعب میٹر ہے، جس کی وجہ سے US EPA AQI 250 ہے جو کہ انتہائی غیر صحت بخش ہے، اور اس بات کا 14% امکان ہے کہ اگلے 24 گھنٹے خطرناک ہوں گے (AQI 300 سے زیادہ)۔\nاس کی بنیادی وجوہات پچھلے 24 گھنٹوں کے دوران PM2.5 کی اوسط، سال کا یہ وقت، اور ہوا کا دباؤ ہیں۔\nسب کو باہر سخت محنت سے بچنا چاہیے، اور بچوں، بزرگوں اور دمہ کے مریضوں کو گھر کے اندر رہنا چاہیے اور اپنی دوائیں تیار رکھنی چاہئیں۔",
-  "source": "gemini:gemini-3.5-flash-lite"
+  "source": "template",
+  "en": "Multan: the next 24 hours are forecast to average 175 µg/m³ of PM2.5 (AQI 250, Very Unhealthy).\nMain drivers: recent pollution and calendar.\nAvoid outdoor activity, keep windows closed and wear an N95 mask if you must go out.",
+  "ur": "ملتان میں آئندہ 24 گھنٹوں کے دوران PM2.5 کی اوسط سطح 175 مائیکروگرام فی مکعب میٹر (AQI 250) متوقع ہے۔\nبڑی وجوہات: حالیہ آلودگی اور موسم اور تہوار کا کیلنڈر۔\nبیرونی سرگرمیوں سے گریز کریں، کھڑکیاں بند رکھیں اور باہر جانا ضروری ہو تو N95 ماسک پہنیں۔"
  },
  "islamabad|2026-12-14": {
   "en": "The forecast 24-hour mean PM2.5 is 68 micrograms per cubic metre, and the US EPA AQI is 160, which is Unhealthy, with a 0% chance that the next 24 hours are hazardous (AQI above 300).\nThis is driven by the time of year, peak pm2.5 in the last 24 hours, and a rise in pm2.5 since yesterday.\nEveryone should reduce outdoor activity, and children, the elderly, and people with asthma should take extra care.",
