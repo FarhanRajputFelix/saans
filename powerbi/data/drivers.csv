@@ -929,11 +929,11 @@ Replay|2026-01-28|multan,Recent pollution,7.177629079379049,0,#2a78d6
 Replay|2026-01-29|multan,Recent pollution,30.065966014224795,0,#2a78d6
 Replay|2026-01-30|multan,Recent pollution,49.47189251018387,0,#2a78d6
 Replay|2026-01-31|multan,Recent pollution,86.69672791896191,0,#2a78d6
-Live|2026-12-14|lahore,Recent pollution,81.52124280711799,0,#2a78d6
-Live|2026-12-14|faisalabad,Recent pollution,41.52710998510674,0,#2a78d6
-Live|2026-12-14|multan,Recent pollution,91.86698083542119,0,#2a78d6
-Live|2026-12-14|islamabad,Recent pollution,-10.247675681471206,0,#2a78d6
-Live|2026-12-14|karachi,Recent pollution,-0.3461839540928793,0,#2a78d6
+Live|2026-12-14|lahore,Recent pollution,84.02008876528387,0,#2a78d6
+Live|2026-12-14|faisalabad,Recent pollution,59.41387933616385,0,#2a78d6
+Live|2026-12-14|multan,Recent pollution,78.71095413319989,0,#2a78d6
+Live|2026-12-14|islamabad,Recent pollution,-10.331758434944728,0,#2a78d6
+Live|2026-12-14|karachi,Recent pollution,3.015146233414587,0,#2a78d6
 Replay|2024-10-01|islamabad,Weather,-1.3697506832495607,1,#eb6834
 Replay|2024-10-02|islamabad,Weather,-1.9668134337391965,1,#eb6834
 Replay|2024-10-03|islamabad,Weather,-2.8370753131052773,1,#eb6834
@@ -1864,11 +1864,11 @@ Replay|2026-01-28|multan,Weather,12.244908680410244,1,#eb6834
 Replay|2026-01-29|multan,Weather,13.592213436372163,1,#eb6834
 Replay|2026-01-30|multan,Weather,14.220713994004,1,#eb6834
 Replay|2026-01-31|multan,Weather,23.04430158771988,1,#eb6834
-Live|2026-12-14|lahore,Weather,27.616371980913378,1,#eb6834
-Live|2026-12-14|faisalabad,Weather,22.223575850188798,1,#eb6834
-Live|2026-12-14|multan,Weather,22.929382138996832,1,#eb6834
-Live|2026-12-14|islamabad,Weather,-0.005100322820746787,1,#eb6834
-Live|2026-12-14|karachi,Weather,2.3137860298176136,1,#eb6834
+Live|2026-12-14|lahore,Weather,23.124509915531256,1,#eb6834
+Live|2026-12-14|faisalabad,Weather,20.305053915425027,1,#eb6834
+Live|2026-12-14|multan,Weather,21.02347484907109,1,#eb6834
+Live|2026-12-14|islamabad,Weather,-0.20698667767766607,1,#eb6834
+Live|2026-12-14|karachi,Weather,1.8511932323610107,1,#eb6834
 Replay|2024-10-01|islamabad,Upwind fires,-1.246950084444678,2,#1baf7a
 Replay|2024-10-02|islamabad,Upwind fires,-1.0762640885190042,2,#1baf7a
 Replay|2024-10-03|islamabad,Upwind fires,-0.9213139182263347,2,#1baf7a
@@ -2799,11 +2799,11 @@ Replay|2026-01-28|multan,Upwind fires,-1.0557143268845213,2,#1baf7a
 Replay|2026-01-29|multan,Upwind fires,-1.3807768809046408,2,#1baf7a
 Replay|2026-01-30|multan,Upwind fires,-0.9143893513680047,2,#1baf7a
 Replay|2026-01-31|multan,Upwind fires,5.072659877360925,2,#1baf7a
-Live|2026-12-14|lahore,Upwind fires,-7.6513716118755735,2,#1baf7a
-Live|2026-12-14|faisalabad,Upwind fires,-6.826421964412686,2,#1baf7a
-Live|2026-12-14|multan,Upwind fires,-8.594251993339011,2,#1baf7a
-Live|2026-12-14|islamabad,Upwind fires,-3.042881010388313,2,#1baf7a
-Live|2026-12-14|karachi,Upwind fires,-3.990974883961046,2,#1baf7a
+Live|2026-12-14|lahore,Upwind fires,-7.550741254872923,2,#1baf7a
+Live|2026-12-14|faisalabad,Upwind fires,-8.00113072529631,2,#1baf7a
+Live|2026-12-14|multan,Upwind fires,-7.152728363520939,2,#1baf7a
+Live|2026-12-14|islamabad,Upwind fires,-3.0510215557240814,2,#1baf7a
+Live|2026-12-14|karachi,Upwind fires,-3.715209947612637,2,#1baf7a
 Replay|2024-10-01|islamabad,Calendar,-0.7913960706415328,3,#eda100
 Replay|2024-10-02|islamabad,Calendar,-1.0202449557394468,3,#eda100
 Replay|2024-10-03|islamabad,Calendar,-0.8886271215299905,3,#eda100
@@ -3734,8 +3734,8 @@ Replay|2026-01-28|multan,Calendar,2.5642534285006695,3,#eda100
 Replay|2026-01-29|multan,Calendar,0.8684740615729357,3,#eda100
 Replay|2026-01-30|multan,Calendar,-1.1331578602859678,3,#eda100
 Replay|2026-01-31|multan,Calendar,-3.3981640151243124,3,#eda100
-Live|2026-12-14|lahore,Calendar,15.104370745137974,3,#eda100
-Live|2026-12-14|faisalabad,Calendar,11.673489080698838,3,#eda100
-Live|2026-12-14|multan,Calendar,12.350262798512345,3,#eda100
-Live|2026-12-14|islamabad,Calendar,11.64124430496348,3,#eda100
-Live|2026-12-14|karachi,Calendar,15.097796754196246,3,#eda100
+Live|2026-12-14|lahore,Calendar,14.53702564300234,3,#eda100
+Live|2026-12-14|faisalabad,Calendar,12.288052034519751,3,#eda100
+Live|2026-12-14|multan,Calendar,12.316206615263974,3,#eda100
+Live|2026-12-14|islamabad,Calendar,11.659880894071094,3,#eda100
+Live|2026-12-14|karachi,Calendar,15.67123815619549,3,#eda100
