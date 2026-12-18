@@ -127,3 +127,9 @@ models/           trained LightGBM models and model card
 reports/          Data Quality Report, findings log, evaluation tables, figures
 docs/             how the data was fetched and cleaned (DATA_PIPELINE.md)
 ```
+
+## Licence and how to cite
+
+* **Code:** MIT licence ([LICENSE](LICENSE)).
+* **Data** (everything under `data/`): CC BY 4.0, crediting SAANS and the original sources listed in [data/README.md](data/README.md#licence-and-attribution).
+* **Citing:** use GitHub's **Cite this repository** button (top right of the repository page), generated from [CITATION.cff](CITATION.cff).

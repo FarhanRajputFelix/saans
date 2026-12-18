@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use SAANS or its cleaned dataset, please cite it as below."
+type: software
+title: "SAANS: Smog Attribution And Nowcasting System"
+abstract: >-
+  An open-data system that forecasts the next 24-hour and 24-48-hour mean PM2.5 for Lahore,
+  Faisalabad, Multan, Islamabad and Karachi, warns when the US EPA AQI is expected to exceed 300,
+  and explains every forecast with SHAP. It combines OpenAQ sensors, NASA FIRMS fire detections,
+  ERA5 weather (via Open-Meteo) and GDELT news, cleaned in nine logged steps into 266,760
+  city-hours (January 2020 to January 2026), with LightGBM models, an LLM news-event calendar,
+  guarded English and Urdu advisories, a Streamlit dashboard and a Power BI report.
+authors:
+  - given-names: Farhan
+    family-names: Bashir
+    affiliation: "Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST), Karachi"
+  - given-names: Zubair
+    family-names: Khan
+    affiliation: "Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST), Karachi"
+  - given-names: Syed Muhammad
+    family-names: Asghar
+    affiliation: "Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST), Karachi"
+repository-code: "https://github.com/FarhanRajputFelix/saans"
+url: "https://saansgit-uhebsjzld3rfqxupnygsop.streamlit.app/"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-18
+keywords:
+  - air quality
+  - PM2.5
+  - smog
+  - forecasting
+  - LightGBM
+  - SHAP
+  - crop burning
+  - Pakistan

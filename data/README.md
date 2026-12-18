@@ -48,3 +48,14 @@ The dashboard's **Cleaned data** tab shows the master table for any city and dat
 | `is_test_season` | True for Oct 2024-Jan 2025 and Oct 2025-Jan 2026, the held-out test seasons |
 
 Missing values: `pm25` is empty where no valid measurement exists (see `gap_hours`). Faisalabad and Multan have PM2.5 only from June 2025.
+
+## Licence and attribution
+
+The data in this folder (including the per-city CSVs in `processed/csv/` and the event calendar `processed/events.json`) is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse it freely, crediting SAANS (see `CITATION.cff`) and the original sources. The code is under the MIT licence (`../LICENSE`).
+
+| Source | Licence of the source data | Credit |
+|---|---|---|
+| OpenAQ PM2.5/PM10 sensors | CC BY 4.0 (AirGradient / The Urban Unit, Hawanama / Pakistan Air Quality Initiative), CC0 (Clarity), US public domain (US diplomatic-post monitors via AirNow and StateAir), as recorded by OpenAQ | OpenAQ and each provider |
+| ERA5 weather via Open-Meteo | CC BY 4.0 | Open-Meteo; Copernicus Climate Change Service (ERA5) |
+| NASA FIRMS fire detections | No restrictions; acknowledgement requested | NASA Fire Information for Resource Management System (FIRMS), part of NASA's Earth Science Data and Information System |
+| GDELT news headlines | Open for unrestricted use; citation requested | The GDELT Project |
