@@ -19,6 +19,7 @@ authors:
   - given-names: Syed Muhammad
     family-names: Asghar
     affiliation: "Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST), Karachi"
+doi: 10.5281/zenodo.25389221
 repository-code: "https://github.com/FarhanRajputFelix/saans"
 url: "https://saansgit-uhebsjzld3rfqxupnygsop.streamlit.app/"
 license: MIT

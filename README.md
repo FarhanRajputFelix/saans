@@ -1,5 +1,7 @@
 # SAANS: Smog Attribution And Nowcasting System
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25389221.svg)](https://doi.org/10.5281/zenodo.25389221)
+
 *Saans* means breath in Urdu.
 
 SAANS forecasts PM2.5 for the next 24 and 48 hours in Lahore, Faisalabad, Multan, Islamabad and Karachi, warns of hazardous days (AQI above 300 on the US EPA scale), explains every forecast with SHAP, and turns it into English and Urdu health advice.
@@ -133,3 +135,4 @@ docs/             how the data was fetched and cleaned (DATA_PIPELINE.md)
 * **Code:** MIT licence ([LICENSE](LICENSE)).
 * **Data** (everything under `data/`): CC BY 4.0, crediting SAANS and the original sources listed in [data/README.md](data/README.md#licence-and-attribution).
 * **Citing:** use GitHub's **Cite this repository** button (top right of the repository page), generated from [CITATION.cff](CITATION.cff).
+* **DOI** (archived on Zenodo, always resolves to the newest version): [10.5281/zenodo.25389221](https://doi.org/10.5281/zenodo.25389221)
