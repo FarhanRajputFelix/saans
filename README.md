@@ -8,7 +8,7 @@ SAANS forecasts PM2.5 for the next 24 and 48 hours in Lahore, Faisalabad, Multan
 
 Data Science course project, SZABIST University Karachi, by Farhan Bashir (2312407), Zubair Khan (2312267) and Syed Muhammad Asghar. Submitted to Sir Ahsan Nisar.
 
-**Live dashboard:** https://saansgit-uhebsjzld3rfqxupnygsop.streamlit.app/ · **Power BI version:** [powerbi/SAANS.pbix](powerbi/SAANS.pbix) ([how to open it](powerbi/README.md))
+**Live dashboard:** https://saansgit-uhebsjzld3rfqxupnygsop.streamlit.app/ · **Power BI version:** [powerbi/SAANS.pbix](powerbi/SAANS.pbix) ([how to open it](powerbi/README.md)) · **Dataset on Kaggle:** [Pakistan Smog: PM2.5, Weather & Fires 2020-2026](https://www.kaggle.com/datasets/farhanrajputx/pakistan-smog-pm2-5-weather-and-fires-2020-2026)
 
 ![SAANS dashboard](reports/figures/dashboard_top.png)
 
@@ -43,11 +43,11 @@ Data Science course project, SZABIST University Karachi, by Farhan Bashir (23124
 | UFI, stagnation index, lags, calendar features | Yes; UFI decay L tuned on training data (50 km) | notebook 04 |
 | SHAP grouped into four driver categories | Yes | notebook 05; dashboard "Why this forecast?" |
 | LLM event extraction, 20-record manual check | Yes, enlarged to 50: 387 events from 2,255 headlines; 76% fully correct on a random 50 (95% interval 64-88%) | notebook 03 |
-| AI Smog Explainer, English and Urdu, guardrails, cached | Yes: number check, template fallback, cache | notebook 06, `saans/advisory.py` |
+| AI Smog Explainer, English and Urdu, guardrails, cached | Yes: number check, Urdu-script check, template fallback, cache | notebook 06, `saans/advisory.py` |
 | Streamlit dashboard: map, 48 h chart with band, "Why today?", what-if, advisory, data-quality tab | Yes, plus live mode and a cleaned-data browser; also as a Power BI report | `app/streamlit_app.py`, `powerbi/` |
 | Coverage map (uneven sensors, data equity) | Yes | notebook 01 `sensor_map.png`; dashboard Data quality tab |
 | Final report and slides | Yes: a long report and a research paper in IEEE format, submitted on the course portal; slides submitted separately | |
-| Publish the cleaned dataset on Kaggle | Not done (needs the author's Kaggle account); the CSVs are ready in `data/processed/csv/` | |
+| Publish the cleaned dataset on Kaggle | Yes: [Pakistan Smog: PM2.5, Weather & Fires 2020-2026](https://www.kaggle.com/datasets/farhanrajputx/pakistan-smog-pm2-5-weather-and-fires-2020-2026) (CC BY 4.0, every column described), with a [starter notebook](https://www.kaggle.com/code/farhanrajputx/saans-starter-load-explore-and-benchmark) that reproduces the persistence benchmark | `data/processed/csv/` |
 
 ## Results
 
