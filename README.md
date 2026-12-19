@@ -136,3 +136,4 @@ docs/             how the data was fetched and cleaned (DATA_PIPELINE.md)
 * **Data** (everything under `data/`): CC BY 4.0, crediting SAANS and the original sources listed in [data/README.md](data/README.md#licence-and-attribution).
 * **Citing:** use GitHub's **Cite this repository** button (top right of the repository page), generated from [CITATION.cff](CITATION.cff).
 * **DOI** (archived on Zenodo, always resolves to the newest version): [10.5281/zenodo.25389221](https://doi.org/10.5281/zenodo.25389221)
+* **Dataset DOI** (the cleaned dataset on Kaggle): [10.34740/kaggle/dsv/24524863](https://doi.org/10.34740/kaggle/dsv/24524863)

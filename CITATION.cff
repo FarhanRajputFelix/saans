@@ -20,6 +20,13 @@ authors:
     family-names: Asghar
     affiliation: "Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST), Karachi"
 doi: 10.5281/zenodo.25389221
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25389221
+    description: "Code, models and data (Zenodo archive, all versions)"
+  - type: doi
+    value: 10.34740/kaggle/dsv/24524863
+    description: "Cleaned dataset on Kaggle"
 repository-code: "https://github.com/FarhanRajputFelix/saans"
 url: "https://saansgit-uhebsjzld3rfqxupnygsop.streamlit.app/"
 license: MIT
