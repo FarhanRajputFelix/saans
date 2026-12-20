@@ -1,6 +1,6 @@
 city,sensors_reporting,sensor_hours_received,sensor_hours_kept,hours_with_pm25_last_24h,result,run_pkt,fire_data,fire_detections
-lahore,10,921,921,22,forecast issued,2026-12-14 09:00,fresh NASA FIRMS data,61
-faisalabad,2,185,185,22,forecast issued,2026-12-14 09:00,fresh NASA FIRMS data,61
-multan,3,94,94,21,forecast issued,2026-12-14 09:00,fresh NASA FIRMS data,61
-islamabad,8,673,673,22,forecast issued,2026-12-14 09:00,fresh NASA FIRMS data,61
-karachi,10,917,917,22,forecast issued,2026-12-14 09:00,fresh NASA FIRMS data,61
+lahore,10,897,897,21,forecast issued,2026-12-20 10:00,fresh NASA FIRMS data,67
+faisalabad,2,188,188,21,forecast issued,2026-12-20 10:00,fresh NASA FIRMS data,67
+multan,3,93,93,20,forecast issued,2026-12-20 10:00,fresh NASA FIRMS data,67
+islamabad,9,724,724,21,forecast issued,2026-12-20 10:00,fresh NASA FIRMS data,67
+karachi,10,902,902,21,forecast issued,2026-12-20 10:00,fresh NASA FIRMS data,67

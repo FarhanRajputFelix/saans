@@ -1,45 +1,45 @@
 {
- "run_utc": "2026-12-14 04:00:00+00:00",
+ "run_utc": "2026-12-20 05:00:00+00:00",
  "cities": {
   "lahore": {
    "sensors_reporting": 10,
-   "sensor_hours_received": 921,
-   "sensor_hours_kept": 921,
-   "hours_with_pm25_last_24h": 22,
+   "sensor_hours_received": 897,
+   "sensor_hours_kept": 897,
+   "hours_with_pm25_last_24h": 21,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-14 04:00:00+00:00"
+   "issued_at_utc": "2026-12-20 05:00:00+00:00"
   },
   "faisalabad": {
    "sensors_reporting": 2,
-   "sensor_hours_received": 185,
-   "sensor_hours_kept": 185,
-   "hours_with_pm25_last_24h": 22,
+   "sensor_hours_received": 188,
+   "sensor_hours_kept": 188,
+   "hours_with_pm25_last_24h": 21,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-14 04:00:00+00:00"
+   "issued_at_utc": "2026-12-20 05:00:00+00:00"
   },
   "multan": {
    "sensors_reporting": 3,
-   "sensor_hours_received": 94,
-   "sensor_hours_kept": 94,
-   "hours_with_pm25_last_24h": 21,
+   "sensor_hours_received": 93,
+   "sensor_hours_kept": 93,
+   "hours_with_pm25_last_24h": 20,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-14 04:00:00+00:00"
+   "issued_at_utc": "2026-12-20 05:00:00+00:00"
   },
   "islamabad": {
-   "sensors_reporting": 8,
-   "sensor_hours_received": 673,
-   "sensor_hours_kept": 673,
-   "hours_with_pm25_last_24h": 22,
+   "sensors_reporting": 9,
+   "sensor_hours_received": 724,
+   "sensor_hours_kept": 724,
+   "hours_with_pm25_last_24h": 21,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-14 04:00:00+00:00"
+   "issued_at_utc": "2026-12-20 05:00:00+00:00"
   },
   "karachi": {
    "sensors_reporting": 10,
-   "sensor_hours_received": 917,
-   "sensor_hours_kept": 917,
-   "hours_with_pm25_last_24h": 22,
+   "sensor_hours_received": 902,
+   "sensor_hours_kept": 902,
+   "hours_with_pm25_last_24h": 21,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-14 04:00:00+00:00"
+   "issued_at_utc": "2026-12-20 05:00:00+00:00"
   }
  },
  "fires": {
@@ -49,7 +49,7 @@
    "MODIS_NRT"
   ],
   "errors": [],
-  "detections_raw": 64,
-  "detections": 61
+  "detections_raw": 72,
+  "detections": 67
  }
 }

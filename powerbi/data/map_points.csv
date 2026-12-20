@@ -929,62 +929,64 @@ Replay|2026-01-28,City,multan,Multan,Multan 91 µg/m³ (Unhealthy),30.1575,71.52
 Replay|2026-01-29,City,multan,Multan,Multan 113 µg/m³ (Unhealthy),30.1575,71.5249,113.4433413494593,Unhealthy,
 Replay|2026-01-30,City,multan,Multan,Multan 132 µg/m³ (Very Unhealthy),30.1575,71.5249,131.94252401072796,Very Unhealthy,
 Replay|2026-01-31,City,multan,Multan,Multan 182 µg/m³ (Very Unhealthy),30.1575,71.5249,181.71299008711244,Very Unhealthy,
-Live|2026-12-14,City,lahore,Lahore,Lahore 184 µg/m³ (Very Unhealthy),31.5497,74.3436,184.42834778713853,Very Unhealthy,
-Live|2026-12-14,City,faisalabad,Faisalabad,Faisalabad 154 µg/m³ (Very Unhealthy),31.4504,73.135,154.30331927900633,Very Unhealthy,
-Live|2026-12-14,City,multan,Multan,Multan 175 µg/m³ (Very Unhealthy),30.1575,71.5249,175.1953719522081,Very Unhealthy,
-Live|2026-12-14,City,islamabad,Islamabad,Islamabad 68 µg/m³ (Unhealthy),33.6844,73.0479,68.36757894391869,Unhealthy,
-Live|2026-12-14,City,karachi,Karachi,Karachi 87 µg/m³ (Unhealthy),24.8607,67.0011,87.1198323925525,Unhealthy,
-Live|2026-12-14,Fire,,"24.7, 75.8",2 fire detections (72 h),24.7,75.8,6.0,"Fire detections, last 72 h",2.0
-Live|2026-12-14,Fire,,"24.9, 67.1",1 fire detections (72 h),24.9,67.1,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"25.5, 68.5",1 fire detections (72 h),25.5,68.5,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"25.9, 69.3",1 fire detections (72 h),25.9,69.3,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"27.9, 69.6",1 fire detections (72 h),27.9,69.6,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"28.0, 69.4",1 fire detections (72 h),28.0,69.4,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"28.2, 69.7",1 fire detections (72 h),28.2,69.7,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"28.3, 70.0",1 fire detections (72 h),28.3,70.0,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"28.4, 70.1",1 fire detections (72 h),28.4,70.1,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"28.4, 70.5",1 fire detections (72 h),28.4,70.5,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"28.6, 70.1",1 fire detections (72 h),28.6,70.1,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"28.6, 70.6",2 fire detections (72 h),28.6,70.6,6.0,"Fire detections, last 72 h",2.0
-Live|2026-12-14,Fire,,"28.7, 70.6",1 fire detections (72 h),28.7,70.6,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"28.9, 70.7",1 fire detections (72 h),28.9,70.7,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"28.9, 70.9",1 fire detections (72 h),28.9,70.9,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"29.1, 71.0",1 fire detections (72 h),29.1,71.0,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"29.8, 70.8",1 fire detections (72 h),29.8,70.8,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"29.8, 70.9",1 fire detections (72 h),29.8,70.9,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"29.9, 72.8",1 fire detections (72 h),29.9,72.8,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"30.1, 70.9",1 fire detections (72 h),30.1,70.9,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"30.1, 72.2",1 fire detections (72 h),30.1,72.2,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"30.2, 70.9",1 fire detections (72 h),30.2,70.9,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"30.4, 70.9",2 fire detections (72 h),30.4,70.9,6.0,"Fire detections, last 72 h",2.0
-Live|2026-12-14,Fire,,"30.6, 70.1",1 fire detections (72 h),30.6,70.1,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"30.9, 70.9",1 fire detections (72 h),30.9,70.9,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"31.0, 70.9",1 fire detections (72 h),31.0,70.9,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"31.1, 70.9",1 fire detections (72 h),31.1,70.9,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"31.1, 71.0",3 fire detections (72 h),31.1,71.0,6.0,"Fire detections, last 72 h",3.0
-Live|2026-12-14,Fire,,"31.2, 70.8",2 fire detections (72 h),31.2,70.8,6.0,"Fire detections, last 72 h",2.0
-Live|2026-12-14,Fire,,"31.2, 70.9",2 fire detections (72 h),31.2,70.9,6.0,"Fire detections, last 72 h",2.0
-Live|2026-12-14,Fire,,"31.6, 70.8",2 fire detections (72 h),31.6,70.8,6.0,"Fire detections, last 72 h",2.0
-Live|2026-12-14,Fire,,"31.7, 70.9",1 fire detections (72 h),31.7,70.9,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"31.7, 71.2",1 fire detections (72 h),31.7,71.2,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"31.8, 71.0",1 fire detections (72 h),31.8,71.0,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"31.8, 71.1",1 fire detections (72 h),31.8,71.1,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"31.8, 71.2",1 fire detections (72 h),31.8,71.2,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"31.9, 71.1",1 fire detections (72 h),31.9,71.1,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"31.9, 72.9",1 fire detections (72 h),31.9,72.9,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"32.0, 71.0",1 fire detections (72 h),32.0,71.0,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"32.0, 71.1",1 fire detections (72 h),32.0,71.1,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"32.0, 73.2",1 fire detections (72 h),32.0,73.2,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"32.1, 72.3",3 fire detections (72 h),32.1,72.3,6.0,"Fire detections, last 72 h",3.0
-Live|2026-12-14,Fire,,"32.1, 72.5",1 fire detections (72 h),32.1,72.5,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"32.1, 73.0",1 fire detections (72 h),32.1,73.0,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"32.2, 72.8",1 fire detections (72 h),32.2,72.8,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"32.2, 73.5",1 fire detections (72 h),32.2,73.5,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"32.3, 72.1",1 fire detections (72 h),32.3,72.1,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"32.3, 72.8",1 fire detections (72 h),32.3,72.8,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"32.4, 73.4",1 fire detections (72 h),32.4,73.4,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"32.4, 73.7",1 fire detections (72 h),32.4,73.7,6.0,"Fire detections, last 72 h",1.0
-Live|2026-12-14,Fire,,"32.5, 73.7",1 fire detections (72 h),32.5,73.7,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,City,lahore,Lahore,Lahore 161 µg/m³ (Very Unhealthy),31.5497,74.3436,161.48901670567486,Very Unhealthy,
+Live|2026-12-20,City,faisalabad,Faisalabad,Faisalabad 179 µg/m³ (Very Unhealthy),31.4504,73.135,179.17870772015314,Very Unhealthy,
+Live|2026-12-20,City,multan,Multan,Multan 199 µg/m³ (Very Unhealthy),30.1575,71.5249,198.64185302279992,Very Unhealthy,
+Live|2026-12-20,City,islamabad,Islamabad,Islamabad 95 µg/m³ (Unhealthy),33.6844,73.0479,95.31461339727176,Unhealthy,
+Live|2026-12-20,City,karachi,Karachi,Karachi 118 µg/m³ (Unhealthy),24.8607,67.0011,118.49704580372521,Unhealthy,
+Live|2026-12-20,Fire,,"24.2, 72.7",1 fire detections (72 h),24.2,72.7,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"25.9, 77.0",2 fire detections (72 h),25.9,77.0,6.0,"Fire detections, last 72 h",2.0
+Live|2026-12-20,Fire,,"26.0, 77.2",2 fire detections (72 h),26.0,77.2,6.0,"Fire detections, last 72 h",2.0
+Live|2026-12-20,Fire,,"27.0, 76.3",1 fire detections (72 h),27.0,76.3,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.1, 69.2",1 fire detections (72 h),28.1,69.2,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.3, 70.0",1 fire detections (72 h),28.3,70.0,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.3, 77.9",1 fire detections (72 h),28.3,77.9,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.5, 70.0",1 fire detections (72 h),28.5,70.0,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.5, 70.3",3 fire detections (72 h),28.5,70.3,6.0,"Fire detections, last 72 h",3.0
+Live|2026-12-20,Fire,,"28.6, 70.2",1 fire detections (72 h),28.6,70.2,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.6, 70.4",1 fire detections (72 h),28.6,70.4,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.6, 70.7",1 fire detections (72 h),28.6,70.7,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.7, 70.6",1 fire detections (72 h),28.7,70.6,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.7, 70.7",1 fire detections (72 h),28.7,70.7,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.7, 77.5",1 fire detections (72 h),28.7,77.5,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.7, 77.8",1 fire detections (72 h),28.7,77.8,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.8, 77.6",1 fire detections (72 h),28.8,77.6,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.8, 77.7",1 fire detections (72 h),28.8,77.7,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"28.9, 77.3",1 fire detections (72 h),28.9,77.3,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"29.0, 70.8",1 fire detections (72 h),29.0,70.8,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"29.0, 76.9",1 fire detections (72 h),29.0,76.9,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"29.0, 77.4",1 fire detections (72 h),29.0,77.4,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"29.0, 77.5",1 fire detections (72 h),29.0,77.5,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"29.2, 71.3",1 fire detections (72 h),29.2,71.3,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"29.2, 75.7",1 fire detections (72 h),29.2,75.7,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"29.3, 77.4",1 fire detections (72 h),29.3,77.4,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"29.6, 77.7",1 fire detections (72 h),29.6,77.7,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"30.1, 70.9",1 fire detections (72 h),30.1,70.9,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"30.6, 73.2",1 fire detections (72 h),30.6,73.2,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"30.9, 72.6",1 fire detections (72 h),30.9,72.6,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.0, 72.1",1 fire detections (72 h),31.0,72.1,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.1, 70.9",1 fire detections (72 h),31.1,70.9,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.1, 71.1",1 fire detections (72 h),31.1,71.1,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.1, 72.8",1 fire detections (72 h),31.1,72.8,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.2, 72.2",1 fire detections (72 h),31.2,72.2,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.2, 73.3",1 fire detections (72 h),31.2,73.3,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.4, 73.5",1 fire detections (72 h),31.4,73.5,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.5, 71.0",1 fire detections (72 h),31.5,71.0,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.5, 72.2",2 fire detections (72 h),31.5,72.2,6.0,"Fire detections, last 72 h",2.0
+Live|2026-12-20,Fire,,"31.5, 72.5",2 fire detections (72 h),31.5,72.5,6.0,"Fire detections, last 72 h",2.0
+Live|2026-12-20,Fire,,"31.5, 75.3",1 fire detections (72 h),31.5,75.3,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.7, 70.7",1 fire detections (72 h),31.7,70.7,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.7, 70.8",1 fire detections (72 h),31.7,70.8,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.7, 71.1",1 fire detections (72 h),31.7,71.1,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.7, 71.2",1 fire detections (72 h),31.7,71.2,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.8, 71.1",1 fire detections (72 h),31.8,71.1,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"31.9, 75.4",1 fire detections (72 h),31.9,75.4,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"32.0, 72.3",3 fire detections (72 h),32.0,72.3,6.0,"Fire detections, last 72 h",3.0
+Live|2026-12-20,Fire,,"32.1, 75.5",1 fire detections (72 h),32.1,75.5,6.0,"Fire detections, last 72 h",1.0
+Live|2026-12-20,Fire,,"32.3, 71.2",2 fire detections (72 h),32.3,71.2,6.0,"Fire detections, last 72 h",2.0
+Live|2026-12-20,Fire,,"32.5, 73.3",2 fire detections (72 h),32.5,73.3,6.0,"Fire detections, last 72 h",2.0
+Live|2026-12-20,Fire,,"33.2, 72.9",2 fire detections (72 h),33.2,72.9,6.0,"Fire detections, last 72 h",2.0
+Live|2026-12-20,Fire,,"33.4, 70.9",4 fire detections (72 h),33.4,70.9,6.0,"Fire detections, last 72 h",4.0
 Replay|2024-10-01,Fire,,"24.4, 67.8",1 fire detections (72 h),24.4,67.8,6.0,"Fire detections, last 72 h",1.0
 Replay|2024-10-01,Fire,,"24.7, 73.9",1 fire detections (72 h),24.7,73.9,6.0,"Fire detections, last 72 h",1.0
 Replay|2024-10-01,Fire,,"24.7, 74.7",1 fire detections (72 h),24.7,74.7,6.0,"Fire detections, last 72 h",1.0
