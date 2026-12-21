@@ -1,27 +1,27 @@
 {
- "lahore|2026-12-20": {
-  "en": "Today's forecast 24-hour mean PM2.5 is 161 micrograms per cubic metre, and the US EPA AQI is 237, which is Very Unhealthy, with a 9% chance of reaching hazardous levels above 300.\nThis is mainly due to the average pm2.5 over the last 24 hours, the time of year, and current air pressure.\nEveryone should avoid outdoor exertion, especially children, the elderly, and people with asthma who need to take extra care.",
-  "ur": "آج کے 24 گھنٹے کے تخمینے کے مطابق پی ایم 2.5 کی اوسط مقدار 161 مائیکرو گرام فی مکعب میٹر ہے، اور یو ایس ای پی اے اے کیو آئی 237 ہے جو کہ انتہائی غیر صحت بخش ہے، جبکہ خطرناک سطح (300 سے اوپر) تک پہنچنے کا امکان 9 فیصد ہے۔\nاس کی بنیادی وجوہات پچھلے 24 گھنٹوں کے دوران پی ایم 2.5 کی اوسط، سال کا یہ وقت، اور ہوا کا دباؤ ہیں۔\nسب لوگ باہر ورزش یا کام کرنے سے گریز کریں، خاص طور پر بچے، بزرگ، اور وہ افراد جنہیں دمے کا مرض ہے، وہ خاص احتیاط کریں۔",
+ "lahore|2026-12-21": {
+  "en": "Lahore's 24-hour mean PM2.5 is 144 micrograms per cubic metre, giving a US EPA AQI of 219 (Very Unhealthy), with a 4% chance of reaching hazardous levels above 300.\nThis is mainly due to the average pm2.5 over the last 24 hours, air pressure, and the time of year.\nEveryone should limit outdoor time, and children, the elderly, and people with asthma should stay indoors with windows closed.",
+  "ur": "لاہور میں اگلے 24 گھنٹوں کے دوران PM2.5 کی اوسط مقدار 144 مائیکرو گرام فی مکعب میٹر ہے، جس کا US EPA AQI 219 (انتہائی غیر صحت بخش) ہے، اور خطرناک درجے (AQI 300 سے اوپر) تک پہنچنے کا امکان 4% ہے۔\nاس کی بنیادی وجوہات پچھلے 24 گھنٹوں کے دوران PM2.5 کی اوسط، ہوا کا دباؤ، اور سال کا یہ وقت ہیں۔\nسب لوگ باہر وقت گزارنا کم کریں، اور بچوں، بزرگوں اور دمے کے مریضوں کو کھڑکیوں کو بند کرکے گھر کے اندر رہنا چاہئے۔",
   "source": "gemini:gemini-3.5-flash-lite"
  },
- "faisalabad|2026-12-20": {
-  "en": "The forecast 24-hour mean PM2.5 is 179 micrograms per cubic metre, giving a US EPA AQI of 254 (Very Unhealthy), with a 31% chance that the next 24 hours are hazardous (AQI above 300).\nThe main reasons are the average pm2.5 over the last 24 hours, time of year, and air pressure.\nEveryone should avoid going outside, especially children, the elderly, and people with asthma.",
-  "ur": "اگلے 24 گھنٹوں کے لیے PM2.5 کی اوسط پیشگوئی 179 مائیکرو گرام فی مکعب میٹر ہے، جس کا US EPA AQI 254 (بہت غیر صحت بخش) ہے، اور اگلے 24 گھنٹوں کے خطرناک (AQI 300 سے اوپر) ہونے کا امکان 31% ہے۔\nاس کی بنیادی وجوہات پچھلے 24 گھنٹوں کے دوران اوسط pm2.5، سال کا یہ وقت، اور ہوا کا دباؤ ہیں۔\nسب کو باہر جانے سے گریز کرنا چاہیے، خاص طور پر بچوں، بزرگوں اور دمہ کے مریضوں کو۔",
+ "faisalabad|2026-12-21": {
+  "en": "In Faisalabad, the forecast 24-hour mean PM2.5 is 184 micrograms per cubic metre, and the US EPA AQI is 259, which is Very Unhealthy.\nThis is driven by the average pm2.5 over the last 24 hours, the time of year, and air pressure, with a 17% chance that the next 24 hours are hazardous (AQI above 300).\nEveryone should avoid outdoor exercise, and children, the elderly, and people with asthma must stay indoors and keep their medicine ready.",
+  "ur": "فیصلآباد میں آئیدہ 24 گھنٹوں کے لیے PM2.5 کا وسط 184 مائکرو گرام فی کیوبک میڑر ہے، اور US EPA AQI 259 ہے جو کہ بہت غیر صحت مند ہے۔\nاس کی وجہ پچھلے 24 گھنٹوں کا غوسط PM2.5، سال کا یہ وقت، اور ہوا کا دباؤ ہے، جبکہ اێمتان ہے کہ اێدا کے 24 گھنٹے خطرناک (AQI 300 سے زیادہ) ہوں، جس کا امکان 17% ہے۔\nہر شخص باہر ورزش سے بچے، اور بچں، بزرگ، اور دمہ کے مریض گھر کے اندر رہیں اور اپنی دوائیں تیار رکھیں۔",
   "source": "gemini:gemini-3.5-flash-lite"
  },
- "multan|2026-12-20": {
-  "source": "template",
-  "en": "Multan: the next 24 hours are forecast to average 199 µg/m³ of PM2.5 (AQI 273, Very Unhealthy).\nMain drivers: recent pollution and weather.\nAvoid outdoor activity, keep windows closed and wear an N95 mask if you must go out.",
-  "ur": "ملتان میں آئندہ 24 گھنٹوں کے دوران PM2.5 کی اوسط سطح 199 مائیکروگرام فی مکعب میٹر (AQI 273) متوقع ہے۔\nبڑی وجوہات: حالیہ آلودگی اور موسم اور ہوا کا جمود۔\nبیرونی سرگرمیوں سے گریز کریں، کھڑکیاں بند رکھیں اور باہر جانا ضروری ہو تو N95 ماسک پہنیں۔"
- },
- "islamabad|2026-12-20": {
-  "en": "The forecast 24-hour mean PM2.5 is 95 micrograms per cubic metre, making the US EPA AQI 179 (Unhealthy), with a 0% chance that the next 24 hours are hazardous (AQI above 300).\nThis is mainly due to the average pm2.5 over the last 24 hours, the time of year, and the average temperature over the last 24 hours.\nResidents should limit outdoor activities, especially children, the elderly, and people with asthma who need to take extra care.",
-  "ur": "اگلے 24 گھنٹوں کے لیے PM2.5 کی اوسط پیشگوئی 95 مائیکرو گرام فی مکعب میٹر ہے، جس کی وجہ سے US EPA AQI 179 (غیر صحت بخش) ہے، اور اگلے 24 گھنٹوں کے خطرناک (AQI 300 سے اوپر) ہونے کا امکان 0% ہے۔\nاس کی بنیادی وجوہات پچھلے 24 گھنٹوں کے دوران PM2.5 کی اوسط، سال کا یہ وقت، اور پچھلے 24 گھنٹوں کی اوسط درجہ حرارت ہیں۔\nشہری باہر کی سرگرمیاں محدود کریں، خاص طور پر بچے، بزرگ اور دمہ کے مریض جو اضافی احتیاط کریں۔",
+ "multan|2026-12-21": {
+  "en": "The forecast 24-hour mean PM2.5 in Multan is 197 micrograms per cubic metre, with a US EPA AQI of 272 (Very Unhealthy) and an 11% chance that the next 24 hours are hazardous (AQI above 300).\nThis is driven by the average pm2.5 over the last 24 hours, the time of year, and the ventilation over the last 24 hours.\nEveryone should avoid outdoor exertion, especially children, the elderly, and people with asthma who need to stay indoors and keep rescue inhalers ready.",
+  "ur": "ملتان میں اگلے 24 گھنٹوں کے لیے PM2.5 کی اوسط پیش گوئی 197 مائیکرو گرام فی مکعب میٹر ہے، امریکی ای پی اے AQI 272 (بہت غیر صحت بخش) ہے، اور اگلے 24 گھنٹوں کے خطرناک (AQI 300 سے اوپر) ہونے کا امکان 11 فیصد ہے۔\nاس کی بنیادی وجوہات پچھلے 24 گھنٹوں کے دوران اوسط pm2.5، سال کا یہ وقت، اور پچھلے 24 گھنٹوں میں ہوا کی نکاسی ہیں۔\nسب کو باہر کی محنت سے گریز کرنا چاہیے، خاص طور پر بچوں، بزرگوں، اور دمہ کے مریضوں کو گھر کے اندر رہنا چاہیے اور اپنے انہیلر تیار رکھنے چاہئیں۔",
   "source": "gemini:gemini-3.5-flash-lite"
  },
- "karachi|2026-12-20": {
-  "en": "The 24-hour mean PM2.5 forecast is 118 micrograms per cubic metre, giving a US EPA AQI of 195, which is Unhealthy.\nThis is mainly due to the average pm2.5 over the last 24 hours, the time of year, and the month, with a 1% chance the next 24 hours are hazardous with an AQI above 300.\nEveryone, especially children, the elderly, and people with asthma, should limit outdoor exertion and wear masks if outside.",
-  "ur": "اگلے 24 گھنٹوں کے لیے PM2.5 کی اوسط پیشگوئی 118 مائیکرو گرام فی مکعب میٹر ہے، جس سے US EPA AQI 195 ہے یعنی غیر صحت بخش۔\nاس کی بنیادی وجوہات پچھلے 24 گھنٹوں کی اوسط PM2.5، سال کا یہ وقت، اور مہینہ ہیں، جبکہ اگلے 24 گھنٹوں میں AQI کے 300 سے اوپر خطرناک ہونے کا امکان 1% ہے۔\nسب لوگ، خاص طور پر بچے، بزرگ، اور دمے کے مریض، باہر کی سرگرمیاں محدود کریں اور باہر جاتے وقت ماسک پہنیں۔",
+ "islamabad|2026-12-21": {
+  "en": "Islamabad forecast 24-hour mean PM2.5: 104 micrograms per cubic metre, US EPA AQI: 185 (Unhealthy), with a chance that the next 24 hours are hazardous (AQI above 300): 1%.\nThe main reasons are average pm2.5 over the last 24 hours, time of year, and time of year.\nPeople should take care, especially children, the elderly, and people with asthma.",
+  "ur": "اسلام آباد کی اگلے 24 گھنٹوں کی اوسط PM2.5 کی پیشن گوئی: 104 مائیکرو گرام فی مکعب میٹر، امریکی EPA AQI: 185 (غیر صحت بخش)، اور اگلے 24 گھنٹوں کے خطرناک (AQI 300 سے زیادہ) ہونے کا امکان: 1%۔\nاہم وجوہات پچھلے 24 گھنٹوں کے دوران اوسط pm2.5، سال کا وقت، اور سال کا وقت ہیں۔\nلوگوں کو احتیاط کرنی چاہیے، خاص طور پر بچوں، بزرگوں اور دمے کے مریضوں کو۔",
+  "source": "gemini:gemini-3.5-flash-lite"
+ },
+ "karachi|2026-12-21": {
+  "en": "The forecast 24-hour mean PM2.5 is 104 micrograms per cubic metre, making the US EPA AQI 185, which is Unhealthy, with a 1% chance that the next 24 hours are hazardous (AQI above 300).\nThis is driven by the average pm2.5 over the last 24 hours, the time of year, and the month.\nEveryone should reduce outdoor activities, and children, the elderly, and people with asthma should take extra care.",
+  "ur": "اگلے 24 گھنٹوں کے لیے PM2.5 کی اوسط پیشگوئی 104 مائیکرو گرام فی مکعب میٹر ہے، جس کی وجہ سے US EPA AQI 185 یعنی غیر صحت بخش ہے، اور اگلے 24 گھنٹوں کے خطرناک (AQI 300 سے اوپر) ہونے کا امکان 1% ہے۔\nاس کی بنیادی وجوہات پچھلے 24 گھنٹوں کے دوران اوسط pm2.5، سال کا وقت، اور مہینہ ہیں۔\nسب لوگ باہر کی سرگرمیاں کم کریں، اور بچوں، بزرگوں اور دمہ کے مریضوں کو خاص احتیاط کرنی چاہیے۔",
   "source": "gemini:gemini-3.5-flash-lite"
  }
 }
