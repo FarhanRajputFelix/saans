@@ -1,45 +1,45 @@
 {
- "run_utc": "2026-12-21 06:00:00+00:00",
+ "run_utc": "2026-12-21 09:00:00+00:00",
  "cities": {
   "lahore": {
    "sensors_reporting": 10,
-   "sensor_hours_received": 796,
-   "sensor_hours_kept": 796,
-   "hours_with_pm25_last_24h": 12,
+   "sensor_hours_received": 882,
+   "sensor_hours_kept": 882,
+   "hours_with_pm25_last_24h": 22,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-21 00:00:00+00:00"
+   "issued_at_utc": "2026-12-21 09:00:00+00:00"
   },
   "faisalabad": {
    "sensors_reporting": 2,
-   "sensor_hours_received": 165,
-   "sensor_hours_kept": 165,
-   "hours_with_pm25_last_24h": 12,
+   "sensor_hours_received": 185,
+   "sensor_hours_kept": 185,
+   "hours_with_pm25_last_24h": 22,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-21 00:00:00+00:00"
+   "issued_at_utc": "2026-12-21 09:00:00+00:00"
   },
   "multan": {
    "sensors_reporting": 3,
-   "sensor_hours_received": 84,
-   "sensor_hours_kept": 84,
-   "hours_with_pm25_last_24h": 11,
+   "sensor_hours_received": 94,
+   "sensor_hours_kept": 94,
+   "hours_with_pm25_last_24h": 21,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-20 23:00:00+00:00"
+   "issued_at_utc": "2026-12-21 09:00:00+00:00"
   },
   "islamabad": {
-   "sensors_reporting": 8,
-   "sensor_hours_received": 652,
-   "sensor_hours_kept": 652,
-   "hours_with_pm25_last_24h": 12,
+   "sensors_reporting": 9,
+   "sensor_hours_received": 733,
+   "sensor_hours_kept": 733,
+   "hours_with_pm25_last_24h": 22,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-21 00:00:00+00:00"
+   "issued_at_utc": "2026-12-21 09:00:00+00:00"
   },
   "karachi": {
    "sensors_reporting": 10,
-   "sensor_hours_received": 731,
-   "sensor_hours_kept": 731,
-   "hours_with_pm25_last_24h": 12,
+   "sensor_hours_received": 730,
+   "sensor_hours_kept": 730,
+   "hours_with_pm25_last_24h": 23,
    "result": "forecast issued",
-   "issued_at_utc": "2026-12-21 00:00:00+00:00"
+   "issued_at_utc": "2026-12-21 09:00:00+00:00"
   }
  },
  "fires": {

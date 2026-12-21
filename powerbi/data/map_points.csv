@@ -929,11 +929,11 @@ Replay|2026-01-28,City,multan,Multan,Multan 91 µg/m³ (Unhealthy),30.1575,71.52
 Replay|2026-01-29,City,multan,Multan,Multan 113 µg/m³ (Unhealthy),30.1575,71.5249,113.4433413494593,Unhealthy,
 Replay|2026-01-30,City,multan,Multan,Multan 132 µg/m³ (Very Unhealthy),30.1575,71.5249,131.94252401072796,Very Unhealthy,
 Replay|2026-01-31,City,multan,Multan,Multan 182 µg/m³ (Very Unhealthy),30.1575,71.5249,181.71299008711244,Very Unhealthy,
-Live|2026-12-21,City,lahore,Lahore,Lahore 144 µg/m³ (Very Unhealthy),31.5497,74.3436,143.92689749122437,Very Unhealthy,
-Live|2026-12-21,City,faisalabad,Faisalabad,Faisalabad 184 µg/m³ (Very Unhealthy),31.4504,73.135,183.92399882034906,Very Unhealthy,
-Live|2026-12-21,City,multan,Multan,Multan 197 µg/m³ (Very Unhealthy),30.1575,71.5249,197.17959440679175,Very Unhealthy,
-Live|2026-12-21,City,islamabad,Islamabad,Islamabad 104 µg/m³ (Unhealthy),33.6844,73.0479,103.86299036988228,Unhealthy,
-Live|2026-12-21,City,karachi,Karachi,Karachi 104 µg/m³ (Unhealthy),24.8607,67.0011,103.69702964391931,Unhealthy,
+Live|2026-12-21,City,lahore,Lahore,Lahore 162 µg/m³ (Very Unhealthy),31.5497,74.3436,162.4297724481467,Very Unhealthy,
+Live|2026-12-21,City,faisalabad,Faisalabad,Faisalabad 194 µg/m³ (Very Unhealthy),31.4504,73.135,193.93759274707008,Very Unhealthy,
+Live|2026-12-21,City,multan,Multan,Multan 150 µg/m³ (Very Unhealthy),30.1575,71.5249,149.79205777513508,Very Unhealthy,
+Live|2026-12-21,City,islamabad,Islamabad,Islamabad 91 µg/m³ (Unhealthy),33.6844,73.0479,90.97831628260131,Unhealthy,
+Live|2026-12-21,City,karachi,Karachi,Karachi 100 µg/m³ (Unhealthy),24.8607,67.0011,99.9012363309021,Unhealthy,
 Live|2026-12-21,Fire,,"27.0, 76.3",1 fire detections (72 h),27.0,76.3,6.0,"Fire detections, last 72 h",1.0
 Live|2026-12-21,Fire,,"28.1, 69.2",1 fire detections (72 h),28.1,69.2,6.0,"Fire detections, last 72 h",1.0
 Live|2026-12-21,Fire,,"28.1, 69.8",1 fire detections (72 h),28.1,69.8,6.0,"Fire detections, last 72 h",1.0

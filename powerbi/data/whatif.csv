@@ -929,11 +929,11 @@ Replay|2026-01-28|multan,0,91.22854157959952,176.0,Unhealthy,#ff0000
 Replay|2026-01-29|multan,0,113.4433413494593,192.0,Unhealthy,#ff0000
 Replay|2026-01-30|multan,0,131.94252401072796,207.0,Very Unhealthy,#8f3f97
 Replay|2026-01-31|multan,0,181.71299008711244,257.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|lahore,0,143.92689749122437,219.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|faisalabad,0,183.92399882034906,259.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|multan,0,197.17959440679175,272.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|islamabad,0,103.86299036988228,185.0,Unhealthy,#ff0000
-Live|2026-12-21|karachi,0,103.69702964391931,185.0,Unhealthy,#ff0000
+Live|2026-12-21|lahore,0,162.4297724481467,238.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|faisalabad,0,193.93759274707008,269.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|multan,0,149.79205777513508,225.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|islamabad,0,90.97831628260131,176.0,Unhealthy,#ff0000
+Live|2026-12-21|karachi,0,99.9012363309021,182.0,Unhealthy,#ff0000
 Replay|2024-10-01|islamabad,10,40.5099437800254,113.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-02|islamabad,10,36.434025043928486,103.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-03|islamabad,10,42.601033919691915,118.0,Unhealthy for Sensitive Groups,#ff7e00
@@ -1864,11 +1864,11 @@ Replay|2026-01-28|multan,10,91.22854157959952,176.0,Unhealthy,#ff0000
 Replay|2026-01-29|multan,10,113.4433413494593,192.0,Unhealthy,#ff0000
 Replay|2026-01-30|multan,10,131.67013890487394,207.0,Very Unhealthy,#8f3f97
 Replay|2026-01-31|multan,10,178.44948875577523,253.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|lahore,10,143.92689749122437,219.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|faisalabad,10,183.92399882034906,259.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|multan,10,197.17959440679175,272.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|islamabad,10,103.86299036988228,185.0,Unhealthy,#ff0000
-Live|2026-12-21|karachi,10,103.69702964391931,185.0,Unhealthy,#ff0000
+Live|2026-12-21|lahore,10,162.4297724481467,238.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|faisalabad,10,193.58859891047317,268.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|multan,10,149.79205777513508,225.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|islamabad,10,90.97831628260131,176.0,Unhealthy,#ff0000
+Live|2026-12-21|karachi,10,99.9012363309021,182.0,Unhealthy,#ff0000
 Replay|2024-10-01|islamabad,20,40.5099437800254,113.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-02|islamabad,20,36.434025043928486,103.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-03|islamabad,20,42.601033919691915,118.0,Unhealthy for Sensitive Groups,#ff7e00
@@ -2799,11 +2799,11 @@ Replay|2026-01-28|multan,20,91.22854157959952,176.0,Unhealthy,#ff0000
 Replay|2026-01-29|multan,20,113.4433413494593,192.0,Unhealthy,#ff0000
 Replay|2026-01-30|multan,20,131.67013890487394,207.0,Very Unhealthy,#8f3f97
 Replay|2026-01-31|multan,20,176.2166624891188,251.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|lahore,20,143.92689749122437,219.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|faisalabad,20,183.92399882034906,259.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|multan,20,192.98660883756065,268.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|islamabad,20,103.86299036988228,185.0,Unhealthy,#ff0000
-Live|2026-12-21|karachi,20,103.69702964391931,185.0,Unhealthy,#ff0000
+Live|2026-12-21|lahore,20,162.4297724481467,238.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|faisalabad,20,190.95244254789796,266.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|multan,20,149.79205777513508,225.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|islamabad,20,90.97831628260131,176.0,Unhealthy,#ff0000
+Live|2026-12-21|karachi,20,99.9012363309021,182.0,Unhealthy,#ff0000
 Replay|2024-10-01|islamabad,30,40.5099437800254,113.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-02|islamabad,30,36.434025043928486,103.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-03|islamabad,30,42.601033919691915,118.0,Unhealthy for Sensitive Groups,#ff7e00
@@ -3734,11 +3734,11 @@ Replay|2026-01-28|multan,30,91.22854157959952,176.0,Unhealthy,#ff0000
 Replay|2026-01-29|multan,30,113.4433413494593,192.0,Unhealthy,#ff0000
 Replay|2026-01-30|multan,30,131.64492851783484,207.0,Very Unhealthy,#8f3f97
 Replay|2026-01-31|multan,30,175.67713708828893,251.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|lahore,30,143.92689749122437,219.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|faisalabad,30,183.92399882034906,259.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|multan,30,192.41209937857312,267.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|islamabad,30,103.86299036988228,185.0,Unhealthy,#ff0000
-Live|2026-12-21|karachi,30,103.69702964391931,185.0,Unhealthy,#ff0000
+Live|2026-12-21|lahore,30,162.4297724481467,238.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|faisalabad,30,190.95244254789796,266.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|multan,30,149.79205777513508,225.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|islamabad,30,90.97831628260131,176.0,Unhealthy,#ff0000
+Live|2026-12-21|karachi,30,99.9012363309021,182.0,Unhealthy,#ff0000
 Replay|2024-10-01|islamabad,40,40.5099437800254,113.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-02|islamabad,40,36.434025043928486,103.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-03|islamabad,40,42.601033919691915,118.0,Unhealthy for Sensitive Groups,#ff7e00
@@ -4669,11 +4669,11 @@ Replay|2026-01-28|multan,40,90.98179669304878,176.0,Unhealthy,#ff0000
 Replay|2026-01-29|multan,40,113.4433413494593,192.0,Unhealthy,#ff0000
 Replay|2026-01-30|multan,40,131.5020229801667,207.0,Very Unhealthy,#8f3f97
 Replay|2026-01-31|multan,40,173.29303078883444,248.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|lahore,40,143.92689749122437,219.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|faisalabad,40,183.92399882034906,259.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|multan,40,190.7596613821587,266.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|islamabad,40,103.86299036988228,185.0,Unhealthy,#ff0000
-Live|2026-12-21|karachi,40,103.69702964391931,185.0,Unhealthy,#ff0000
+Live|2026-12-21|lahore,40,162.4297724481467,238.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|faisalabad,40,190.95244254789796,266.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|multan,40,148.49762620353846,224.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|islamabad,40,90.97831628260131,176.0,Unhealthy,#ff0000
+Live|2026-12-21|karachi,40,99.9012363309021,182.0,Unhealthy,#ff0000
 Replay|2024-10-01|islamabad,50,40.5099437800254,113.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-02|islamabad,50,36.434025043928486,103.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-03|islamabad,50,42.601033919691915,118.0,Unhealthy for Sensitive Groups,#ff7e00
@@ -5604,11 +5604,11 @@ Replay|2026-01-28|multan,50,90.98179669304878,176.0,Unhealthy,#ff0000
 Replay|2026-01-29|multan,50,113.4433413494593,192.0,Unhealthy,#ff0000
 Replay|2026-01-30|multan,50,128.61424939034043,204.0,Very Unhealthy,#8f3f97
 Replay|2026-01-31|multan,50,172.72190812838898,248.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|lahore,50,143.92689749122437,219.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|faisalabad,50,182.97960251065012,258.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|multan,50,190.7596613821587,266.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|islamabad,50,102.7734013971326,184.0,Unhealthy,#ff0000
-Live|2026-12-21|karachi,50,103.69702964391931,185.0,Unhealthy,#ff0000
+Live|2026-12-21|lahore,50,162.4297724481467,238.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|faisalabad,50,190.6124356116051,266.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|multan,50,148.49762620353846,224.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|islamabad,50,89.4940923906206,175.0,Unhealthy,#ff0000
+Live|2026-12-21|karachi,50,99.9012363309021,182.0,Unhealthy,#ff0000
 Replay|2024-10-01|islamabad,60,40.5099437800254,113.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-02|islamabad,60,36.374723236450976,103.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-03|islamabad,60,42.601033919691915,118.0,Unhealthy for Sensitive Groups,#ff7e00
@@ -6539,11 +6539,11 @@ Replay|2026-01-28|multan,60,90.32102199598387,175.0,Unhealthy,#ff0000
 Replay|2026-01-29|multan,60,113.4433413494593,192.0,Unhealthy,#ff0000
 Replay|2026-01-30|multan,60,128.57217249807795,204.0,Very Unhealthy,#8f3f97
 Replay|2026-01-31|multan,60,166.1193164738643,241.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|lahore,60,143.92689749122437,219.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|faisalabad,60,181.92953019443303,257.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|multan,60,190.14878241585492,265.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|islamabad,60,102.7734013971326,184.0,Unhealthy,#ff0000
-Live|2026-12-21|karachi,60,103.69702964391931,185.0,Unhealthy,#ff0000
+Live|2026-12-21|lahore,60,162.4297724481467,238.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|faisalabad,60,189.42981139989462,264.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|multan,60,148.49762620353846,224.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|islamabad,60,89.4940923906206,175.0,Unhealthy,#ff0000
+Live|2026-12-21|karachi,60,99.9012363309021,182.0,Unhealthy,#ff0000
 Replay|2024-10-01|islamabad,70,40.5099437800254,113.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-02|islamabad,70,36.374723236450976,103.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-03|islamabad,70,42.54173211221441,118.0,Unhealthy for Sensitive Groups,#ff7e00
@@ -7474,11 +7474,11 @@ Replay|2026-01-28|multan,70,90.32102199598387,175.0,Unhealthy,#ff0000
 Replay|2026-01-29|multan,70,113.4433413494593,192.0,Unhealthy,#ff0000
 Replay|2026-01-30|multan,70,128.57217249807795,204.0,Very Unhealthy,#8f3f97
 Replay|2026-01-31|multan,70,166.1193164738643,241.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|lahore,70,143.92689749122437,219.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|faisalabad,70,181.71714180731027,257.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|multan,70,188.00826306613672,263.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|islamabad,70,102.7734013971326,184.0,Unhealthy,#ff0000
-Live|2026-12-21|karachi,70,103.69702964391931,185.0,Unhealthy,#ff0000
+Live|2026-12-21|lahore,70,162.4297724481467,238.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|faisalabad,70,189.42981139989462,264.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|multan,70,148.1347032635354,223.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|islamabad,70,89.4940923906206,175.0,Unhealthy,#ff0000
+Live|2026-12-21|karachi,70,99.9012363309021,182.0,Unhealthy,#ff0000
 Replay|2024-10-01|islamabad,80,40.5099437800254,113.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-02|islamabad,80,36.374723236450976,103.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-03|islamabad,80,42.54173211221441,118.0,Unhealthy for Sensitive Groups,#ff7e00
@@ -8409,11 +8409,11 @@ Replay|2026-01-28|multan,80,88.661811986761,174.0,Unhealthy,#ff0000
 Replay|2026-01-29|multan,80,110.22801412347086,189.0,Unhealthy,#ff0000
 Replay|2026-01-30|multan,80,128.4749837301621,204.0,Very Unhealthy,#8f3f97
 Replay|2026-01-31|multan,80,164.8108304771516,240.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|lahore,80,143.92689749122437,219.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|faisalabad,80,181.71714180731027,257.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|multan,80,186.944461906956,262.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|islamabad,80,102.7734013971326,184.0,Unhealthy,#ff0000
-Live|2026-12-21|karachi,80,103.69702964391931,185.0,Unhealthy,#ff0000
+Live|2026-12-21|lahore,80,162.4297724481467,238.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|faisalabad,80,189.42981139989462,264.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|multan,80,146.4783407385574,222.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|islamabad,80,89.4940923906206,175.0,Unhealthy,#ff0000
+Live|2026-12-21|karachi,80,99.9012363309021,182.0,Unhealthy,#ff0000
 Replay|2024-10-01|islamabad,90,40.5099437800254,113.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-02|islamabad,90,36.374723236450976,103.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-03|islamabad,90,42.54173211221441,118.0,Unhealthy for Sensitive Groups,#ff7e00
@@ -9344,11 +9344,11 @@ Replay|2026-01-28|multan,90,88.29620094883121,174.0,Unhealthy,#ff0000
 Replay|2026-01-29|multan,90,109.49144120519856,189.0,Unhealthy,#ff0000
 Replay|2026-01-30|multan,90,127.1208268923186,203.0,Very Unhealthy,#8f3f97
 Replay|2026-01-31|multan,90,157.44709514015133,233.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|lahore,90,143.92689749122437,219.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|faisalabad,90,181.1614371349868,256.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|multan,90,184.18392005451767,259.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|islamabad,90,102.7734013971326,184.0,Unhealthy,#ff0000
-Live|2026-12-21|karachi,90,103.69702964391931,185.0,Unhealthy,#ff0000
+Live|2026-12-21|lahore,90,162.4297724481467,238.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|faisalabad,90,188.87410672757116,264.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|multan,90,145.74522223956578,221.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|islamabad,90,89.4940923906206,175.0,Unhealthy,#ff0000
+Live|2026-12-21|karachi,90,99.9012363309021,182.0,Unhealthy,#ff0000
 Replay|2024-10-01|islamabad,100,40.5099437800254,113.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-02|islamabad,100,36.374723236450976,103.0,Unhealthy for Sensitive Groups,#ff7e00
 Replay|2024-10-03|islamabad,100,42.54173211221441,118.0,Unhealthy for Sensitive Groups,#ff7e00
@@ -10279,8 +10279,8 @@ Replay|2026-01-28|multan,100,88.29620094883121,174.0,Unhealthy,#ff0000
 Replay|2026-01-29|multan,100,106.83408150205688,187.0,Unhealthy,#ff0000
 Replay|2026-01-30|multan,100,126.20904263161829,202.0,Very Unhealthy,#8f3f97
 Replay|2026-01-31|multan,100,154.25071055980735,229.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|lahore,100,143.92689749122437,219.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|faisalabad,100,178.7071296560287,254.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|multan,100,180.4267747185219,255.0,Very Unhealthy,#8f3f97
-Live|2026-12-21|islamabad,100,102.7734013971326,184.0,Unhealthy,#ff0000
-Live|2026-12-21|karachi,100,103.69702964391931,185.0,Unhealthy,#ff0000
+Live|2026-12-21|lahore,100,162.4297724481467,238.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|faisalabad,100,187.082691036102,262.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|multan,100,144.74784692049826,220.0,Very Unhealthy,#8f3f97
+Live|2026-12-21|islamabad,100,89.4940923906206,175.0,Unhealthy,#ff0000
+Live|2026-12-21|karachi,100,99.9012363309021,182.0,Unhealthy,#ff0000
