@@ -273,18 +273,18 @@ def load_snapshot(folder=ROOT / "app" / "data" / "live_snapshot") -> dict | None
 
 if __name__ == "__main__":  # python -m saans.live  -> one live run, saved as the dashboard snapshot (used by the scheduled job)
     import os
-    import sys
     from saans import advisory
     res = forecast()
     print(res["status"]["run_utc"], {c: v.get("result") for c, v in res["status"]["cities"].items()},
           "| fires fresh:", res["status"]["fires"]["fresh"], res["status"]["fires"].get("errors") or "")
     if res["forecasts"].empty:
-        sys.exit("No forecast issued; the existing snapshot is kept.")
-    use_llm = bool(os.getenv("GEMINI_API_KEY") or os.getenv("GROQ_API_KEY"))
-    advice = {}
-    for r in res["forecasts"].itertuples():
-        d = r.time_pkt.strftime("%Y-%m-%d")
-        advice[f"{r.city}|{d}"] = advisory.write(r.city, d, r.forecast_24h, r.hazard_prob, r.top_drivers, use_llm=use_llm)
-    save_snapshot(res)
-    (ROOT / "app" / "data" / "live_snapshot" / "advisories.json").write_text(json.dumps(advice, ensure_ascii=False, indent=1), encoding="utf-8")
-    print("snapshot saved")
+        print("No forecast issued; the existing snapshot is kept.")
+    else:
+        use_llm = bool(os.getenv("GEMINI_API_KEY") or os.getenv("GROQ_API_KEY"))
+        advice = {}
+        for r in res["forecasts"].itertuples():
+            d = r.time_pkt.strftime("%Y-%m-%d")
+            advice[f"{r.city}|{d}"] = advisory.write(r.city, d, r.forecast_24h, r.hazard_prob, r.top_drivers, use_llm=use_llm)
+        save_snapshot(res)
+        (ROOT / "app" / "data" / "live_snapshot" / "advisories.json").write_text(json.dumps(advice, ensure_ascii=False, indent=1), encoding="utf-8")
+        print("snapshot saved")
